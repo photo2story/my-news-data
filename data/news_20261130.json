@@ -1,5 +1,16 @@
 [
   {
+    "id": "07849775d226734f128ea310e4d90123",
+    "source": "dnews",
+    "title": "[2025년 결산 건설업 경영분석] 종합건설업계, 최근 10년 간 최악의 성적표",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271714040350993",
+    "publishedAt": "2026-11-30T03:00:00.000Z",
+    "content": "건설매출 7.3％ 감소…가장 큰 폭 감소 대금 회수에 87.5일 걸려 10년래 최장소기업 영업이익률 1.2％로 최저 [대한경제=정석한 기자]종합건설업계가 최근 10년간 최악의 성적표를 받아들었다.지난해 건설공사를 통해 벌어들인 매출이 최근 10년 사이 가장 큰 폭으로 ...",
+    "summary": null,
+    "filter": "건설업",
+    "createdAt": "2026-11-30T03:00:00.000Z"
+  },
+  {
     "id": "439790e29ec54939099acaf3337e94c2",
     "source": "dnews",
     "title": "[2026 스마트건설의 날] (2) “엔진 갖췄다…이제는 현장 ‘견인력’ 만들어야”",
@@ -57,7 +68,7 @@
   {
     "id": "ab4059906e59735e22c163d7316e2c2f",
     "source": "dnews",
-    "title": "[대한도시정비포럼 전문위원 칼럼] 정비사업에서 CM은 무엇이 다른가?…정비업체ㆍ감리와의 차이",
+    "title": "[대한도시정비포럼 전문위원 칼럼] 정비사업에서 CM은 무엇이 다른가?",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290804252370054",
     "publishedAt": "2026-11-30T03:00:00.000Z",
     "content": "대한도시정비포럼은 <대한경제>가 만든 업계, 전문가, 조합(추진위)이 한 자리에 모여 정보를 교류하고, 제도 개선 방안을 논의하는 민간 협력 플랫폼입니다. 매주 각 분야 전문위원들의 시장 분석을 들려 드립니다.‘정비업체는 사업을 추진하고 감리는 공사를 확인하며, CM( ...",
@@ -110,6 +121,77 @@
     "createdAt": "2026-11-30T03:00:00.000Z"
   },
   {
+    "id": "dad4c265bbc38b86ecc3033f813d782d",
+    "source": "engdaily",
+    "title": "두 번 문턱 못 넘은 새만금 하수처리시설, 수의계약 수순 밟나",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24001",
+    "publishedAt": "2026-11-30T01:11:00.000Z",
+    "summary": null,
+    "filter": "수의계약",
+    "createdAt": "2026-11-30T01:11:00.000Z"
+  },
+  {
+    "id": "f97d58ff98d00d93662e643061339a31",
+    "source": "engdaily",
+    "title": "박찬대·우상호·추미애 “평화고속도로 공동 추진할 것”",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24000",
+    "publishedAt": "2026-11-30T01:02:00.000Z",
+    "summary": null,
+    "filter": "고속도로",
+    "createdAt": "2026-11-30T01:02:00.000Z"
+  },
+  {
+    "id": "d672232e7adfd3395b6f0657b4439ece",
+    "source": "engdaily",
+    "title": "찬밥신세였던 수공-한전 전관, 몸값 과열 조짐",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=23999",
+    "publishedAt": "2026-11-30T00:54:00.000Z",
+    "summary": null,
+    "filter": "한전",
+    "createdAt": "2026-11-30T00:54:00.000Z"
+  },
+  {
+    "id": "56d47a0594e4b7aff7c65282d3cc8990",
+    "source": "engdaily",
+    "title": "엔지니어링 업황, 회복세 뚜렷…\"내년 더 좋아진다\"",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=23998",
+    "publishedAt": "2026-11-30T00:33:00.000Z",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-11-30T00:33:00.000Z"
+  },
+  {
+    "id": "496eaefc58fb9d3365f3de944ffc4252",
+    "source": "dnews",
+    "title": "SK에코플랜트, 효성중공업과 차세대 전력 인프라 기술 협력 MOU",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611300923153660130",
+    "publishedAt": "2026-11-30T00:29:00.000Z",
+    "content": "[대한경제=김수정 기자]SK에코플랜트는 지난 25일 서울 종로구 수송동 본사에서 효성중공업과 ‘AI 데이터센터 차세대 전력 인프라 기술 협력을 위한 업무협약(MOU)’을 체결했다고 30일 밝혔다. 협약식에는 김대성 SK에코플랜트 E&T센터장과 연규찬 효성중공업 그리드솔 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-11-30T00:29:00.000Z"
+  },
+  {
+    "id": "0126c3decc49d0d85fdd0c6c0fb8952b",
+    "source": "engdaily",
+    "title": "재해예방대책 실시설계부터 반영 필수화 '초읽기'",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=23996",
+    "publishedAt": "2026-11-30T00:27:00.000Z",
+    "summary": null,
+    "filter": "실시설계",
+    "createdAt": "2026-11-30T00:27:00.000Z"
+  },
+  {
+    "id": "76e3e208691899ad8dd170fbaacca3fa",
+    "source": "engdaily",
+    "title": "조달청 “BIM 활용 확대할 것”",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=23994",
+    "publishedAt": "2026-11-30T00:05:00.000Z",
+    "summary": null,
+    "filter": "BIM",
+    "createdAt": "2026-11-30T00:05:00.000Z"
+  },
+  {
     "id": "3819f449efd7c0bd5b20b9f58a531acd",
     "source": "dnews",
     "title": "롯데건설 '러브하우스', 제1회 시슐랭 스타 선정",
@@ -119,16 +201,5 @@
     "summary": null,
     "filter": "건설업",
     "createdAt": "2026-11-29T21:01:00.000Z"
-  },
-  {
-    "id": "07849775d226734f128ea310e4d90123",
-    "source": "dnews",
-    "title": "[2025년 결산 건설업 경영분석] 종합건설업계, 최근 10년 간 최악의 성적표",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271714040350993",
-    "publishedAt": "2026-11-29T21:00:00.000Z",
-    "content": "건설매출 7.3％ 감소…가장 큰 폭 감소 대금 회수에 87.5일 걸려 10년래 최장소기업 영업이익률 1.2％로 최저 [대한경제=정석한 기자]종합건설업계가 최근 10년간 최악의 성적표를 받아들었다.지난해 건설공사를 통해 벌어들인 매출이 최근 10년 사이 가장 큰 폭으로 ...",
-    "summary": null,
-    "filter": "건설업",
-    "createdAt": "2026-11-29T21:00:00.000Z"
   }
 ]
