@@ -1,5 +1,36 @@
 [
   {
+    "id": "67751923e99352dbe91e2f1a4f95d797",
+    "source": "engdaily",
+    "title": "다목적댐 저장된 물 활용 제도화 길 열리나",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24028",
+    "publishedAt": "2026-12-01T08:49:00.000Z",
+    "summary": null,
+    "filter": "도화",
+    "createdAt": "2026-12-01T08:49:00.000Z"
+  },
+  {
+    "id": "9a923732f81afe6c1873299128e31708",
+    "source": "dnews",
+    "title": "[인사] IBK투자증권",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011726506100537",
+    "publishedAt": "2026-12-01T08:26:00.000Z",
+    "content": "IBK투자증권 <임원 신규선임> ◇전무 △리서치본부장 兼 투자분석부장 정용택 <부서장 신규보임> ◇전문이사 △총무부장 박용준 ◇부장 △인프라금융부장 신윤섭 △고객자산관리부장 김환희 △시스템운영보안부장 정은미 △채권시장부장 장동혁 ◇차장 △리스크관리부장 김근영 △IT기 ...",
+    "summary": null,
+    "filter": "인프라",
+    "createdAt": "2026-12-01T08:26:00.000Z"
+  },
+  {
+    "id": "7423e8fac4884c5cfffe509f19a888bf",
+    "source": "engdaily",
+    "title": "12월 1주 엔지니어링 주간 입낙찰 동향",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24024",
+    "publishedAt": "2026-12-01T06:47:00.000Z",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-01T06:47:00.000Z"
+  },
+  {
     "id": "e6c7512cf11441519fcf9e5cb2846fb1",
     "source": "dnews",
     "title": "[포토] 건설산업 동반성장의 주역들",
@@ -257,6 +288,116 @@
     "source": "dnews",
     "title": "방치된 전동킥보드, 신고부터 수거ㆍ견인까지 체계화",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010949373980374",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "b183720983bfe0e2ff731de09e35eb73",
+    "source": "dnews",
+    "title": "현대L&C, 태양광 전용 방수 패키지 수주 특수",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010916466130359",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "[대한경제=서용원 기자]현대L&C는 지붕 태양광 전용 방수 패키지 ‘태양광 TPO 시스템’의 올해(1∼11월) 수주액이 전년동기 대비 156% 증가했다고 1일 밝혔다. 같은 기간 수주 건수도 36% 늘었다.태양광 TPO 시스템은 지붕 마감재인 ‘TPO(열가소성 폴리올레 ...",
+    "summary": null,
+    "filter": "태양광",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "242e5d2656c4bf9651d4b4800d9016eb",
+    "source": "dnews",
+    "title": "GS건설-현대건설-현대엔지니어링, 건설로봇 도입ㆍ확산 ‘맞손’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010929360360363",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "[대한경제=김민수 기자]국내 주요 건설사들이 고질적인 인력난과 생산성 저하 문제를 해결하기 위해 건설로봇의 현장 확산에 힘을 모은다.GS건설은 지난달 30일 허진홍 GS건설 신성장사업개발본부장과 김재영 HMG건설기술연구원장이 참석한 가운데 서울 종로구 GS건설 본사에서 ...",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "b80a401c10392c0d842deb0dadd0c175",
+    "source": "dnews",
+    "title": "한국철강협회, ‘국산 컬러강판 품질신뢰 캠페인’ 카드뉴스 공개",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010947218040373",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "한국철강협회는 1일부터 협회와 국내 컬러강판 4개사(동국씨엠, KG스틸, 포스코스틸리온, 세아씨엠)와 인스타그램에서 ‘국산 컬러강판 품질신뢰 캠페인’ 카드뉴스를 공개한다고 밝혔다. 카드뉴스는 샌드위치패널 등 건축자재를 구매하거나 납품받을 때, 해당 제품에 사용된 컬러 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "dfc41116537b751ed6050ab8ce81d5fc",
+    "source": "dnews",
+    "title": "“겨울ㆍ연말 인테리어, ‘LX Z:IN 플래그십’에서”",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011034072900400",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "[대한경제=서용원 기자]LX하우시스는 오는 31일까지 서울 강남구 논현동에 위치한 대표 전시장 ‘LX Z:IN 플래그십’에서 ‘취향의 발견 - 홀리데이 인 LX Z:IN 플래그십’ 행사를 진행한다고 1일 밝혔다.행사기간 동안 ‘LX Z:IN 플래그십’을 인기 인테리어 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "604d99078ebd4af04c02418e48d1205e",
+    "source": "dnews",
+    "title": "한국BIM학회, ‘2026 국제심포지엄’ 성료",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011438549280495",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "[대한경제=김민수 기자] 한국BIM학회(회장 추승연)는 지난달 27일 서울시 성북구 국민대학교에서 개최한 ‘2026 한국BIM학회 국제심포지엄’을 성황리에 마무리했다고 1일 밝혔다.‘BIM 넥서스: 에이전틱 건설의 미래를 만들다’를 주제로 열린 이번 심포지엄에는 국내외 ...",
+    "summary": null,
+    "filter": "BIM",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "35021b5826a737536a7e32685c53c774",
+    "source": "dnews",
+    "title": "도공 총괄주관 ‘2026 스마트건설ㆍ안전ㆍAI 엑스포’ 성료",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011356400640474",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "AIㆍ로봇ㆍ드론 등 기술 확산 및 혁신 생태계 연결역대 최대 규모 258개 기업 참여…협력 기회 확대[대한경제=김민수 기자] 한국도로공사(사장 유정훈)는 총괄주관기관을 맡아 지난달 25∼27일 경기도 고양시 킨텍스에서 개최한 ‘2026 스마트건설ㆍ안전ㆍAI(인공지능) ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "62b9a9178a7882041901b997f0d3990d",
+    "source": "dnews",
+    "title": "청소년의 일상에 디자인을 더하다...셋어컨셉, 인천 송도 청소년 문화공간 새롭게 조성",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011356053430472",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "공공시설이 단순한 기능 중심의 공간에서 이용자의 경험과 일상에 가치를 더하는 생활문화공간으로 변화하고 있는 가운데, 인천 송도국제도시의 청소년 휴게 공간이 새로운 모습으로 조성될 예정이다.종합디자인전문회사 셋어컨셉(SET A CONCEPT)은 인천 연수 청소년센터의 청 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "3e448c3a1420b16ed6ed9f75dfa63adb",
+    "source": "dnews",
+    "title": "보령, 김성진 부사장 승진 등 임원 인사 단행",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011643560460529",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "김성진 CSO 부사장 승진… 전사 사업 전략·관리 총괄, 글로벌 비즈니스 확대 지휘임동주·장윤희 상무 선임… 우주 생명과학 연구 인프라 사업 본격 실행·우주 분야 미래 인재 육성 주도김태환 상무 선임… 20년 넘게 보령에서 성장한 약사 출신 제품개발 전문가[대한경제=김 ...",
+    "summary": null,
+    "filter": "인프라",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "b1a5dccee8efd8c592cf7b5eeb3d7961",
+    "source": "dnews",
+    "title": "서울에너지공사, 이사회 의장에 김의승 前 서울시 행정1부시장 선출",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011410581570484",
+    "publishedAt": "2026-12-01T03:00:00.000Z",
+    "content": "[대한경제=임성엽 기자]서울에너지공사(사장 황보연)는 1일 제74회 이사회를 개최하고 김의승 전 서울특별시 행정1부시장을 신임 이사회 의장으로 선출했다고 이날 밝혔다.김의승 신임 의장은 서울시 경제정책실장, 기획조정실장, 행정1부시장 등 주요 보직을 두루 역임한 행정 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "id": "7316829297fcbcc516ab5cccb8cf48ec",
+    "source": "dnews",
+    "title": "웰니스 관광 즐기러 강북구 찾는다",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011109574780413",
     "publishedAt": "2026-12-01T03:00:00.000Z",
     "content": "",
     "summary": null,

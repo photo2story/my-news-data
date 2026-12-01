@@ -130,5 +130,16 @@
     "summary": null,
     "filter": "LH",
     "createdAt": "2026-11-29T03:00:00.000Z"
+  },
+  {
+    "id": "b2f22e3b08967a747c9627d4d4270d9a",
+    "source": "dnews",
+    "title": "[하우징 발언대] 재개발 동의율 70%, 특혜 아닌 형평성 회복",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291347543910089",
+    "publishedAt": "2026-11-29T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-11-29T03:00:00.000Z"
   }
 ]
