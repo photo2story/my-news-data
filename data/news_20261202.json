@@ -1,5 +1,16 @@
 [
   {
+    "id": "28402db863debcf6db07e6e32fc6827e",
+    "source": "dnews",
+    "title": "차기 하나은행장에 강성묵 하나금융 부회장 내정",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021940229140730",
+    "publishedAt": "2026-12-02T10:42:00.000Z",
+    "content": "[대한경제=서용원 기자]차기 하나은행장 후보로 강성묵 하나금융지주 부회장 겸 하나증권 대표가 내정됐다. 하나카드 대표에는 오정택 하나금융지주 부사장 겸 하나은행 부행장이 내정됐다. 2일 하나금융지주에 따르면 그룹임원후보추천위원회(임추위)는 하나은행장 후보로 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-02T10:42:00.000Z"
+  },
+  {
     "id": "42c38bbec8866ed2c718048f80015cc0",
     "source": "engdaily",
     "title": "CTX 서대전역 연장, 국가철도망 반영",
@@ -267,6 +278,72 @@
     "source": "dnews",
     "title": "‘외국인 친화도시’ 서울…오세훈표 시정 주목",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021057176460619",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-02T03:00:00.000Z"
+  },
+  {
+    "id": "fb817ccb66b894c078058a6d788bbaa5",
+    "source": "dnews",
+    "title": "[세법개정안 재경위 통과] ‘도시철도 영세율’ 경과조치 대상 확대로 숨통",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011335064580462",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "content": "[대한경제=홍샛별 기자]도시철도 건설용역에 대한 부가가치세 영세율 일몰 폐지나 기한 연장은 결국 불발됐지만, 경과조치 적용 대상이 정부안보다 확대되면서 일부 민자철도 사업들이 급한 불을 끄게 됐다. 다만 후속 대형 철도사업들은 여전히 부가세 10% 부과 대상에 놓이게 ...",
+    "summary": null,
+    "filter": "민자",
+    "createdAt": "2026-12-02T03:00:00.000Z"
+  },
+  {
+    "id": "f4252fb9b057c1a36c250aa414aeaf14",
+    "source": "dnews",
+    "title": "한미글로벌, ‘자율주행 시대, 도시와 건물의 변화와 새로운 기회’ 포럼 개최",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020939573460587",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "content": "[대한경제=홍샛별 기자]한미글로벌(회장 김종훈)은 오는 10일 오후 2시 서울 강남구 언주로 건설회관 2층 중회의실에서 ‘자율주행 시대, 도시와 건물의 변화와 새로운 기회’를 주제로 포럼을 개최한다고 2일 밝혔다.건설산업비전포럼이 주최하고 한미글로벌이 주관하는 이번 행 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-02T03:00:00.000Z"
+  },
+  {
+    "id": "768f23760ae01b833af36ea1eb1afc1f",
+    "source": "dnews",
+    "title": "쌍용건설, 2239억원 왜관 습도조절창고 공사 수주 유력",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011719141150536",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "content": "쌍용건설이 국군재정관리단이 발주한 ‘26-U-왜관 습도조절창고 시설공사(5007)’ 수주에 다가섰다.1일 쌍용건설에 따르면 국군재정관리단은 종합심사와 하도급계획 심사를 거쳐 지난달 30일 쌍용건설을 최종 낙찰자로 선정했다. 이 공사는 종합심사낙찰제(일반공사) 방식으로 ...",
+    "summary": null,
+    "filter": "종합심사낙찰제",
+    "createdAt": "2026-12-02T03:00:00.000Z"
+  },
+  {
+    "id": "fbe9addf95967dac42eaf5be07b92712",
+    "source": "dnews",
+    "title": "[인사] 이가ACM건축사사무소",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020854068410568",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "content": "◇이가ACM건축사사무소 <전무 승진> △조성래 수주전략본부장 △정명훈 건설사업본부장 <상무 승진> △김명진 스마트도시본부장 <이사대우 승진> △나희남 건설사업본부 건설사업실장 △김윤희 전략재무실(CSF실)장 <전보> △정찬영 마케팅본부장 △정영철 수주전략본부 수주전략실 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-02T03:00:00.000Z"
+  },
+  {
+    "id": "506a4382594ce2e394d3f8d80465c566",
+    "source": "dnews",
+    "title": "인력 충원 방안도 미지수",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021342301500662",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-02T03:00:00.000Z"
+  },
+  {
+    "id": "3c7674a0e521da97deecbd7b07e0cb4f",
+    "source": "dnews",
+    "title": "소규모 정비사업 권한이양 기준 ‘안갯속’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021313000380646",
     "publishedAt": "2026-12-02T03:00:00.000Z",
     "content": "",
     "summary": null,
