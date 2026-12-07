@@ -1,5 +1,25 @@
 [
   {
+    "id": "1307d77bf289043f164f475aa0a3c5ce",
+    "source": "engdaily",
+    "title": "중대사고 조사 권한, 국토부 장관 손 떠나 국무조정실로",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24087",
+    "publishedAt": "2026-12-07T08:57:00.000Z",
+    "summary": null,
+    "filter": "국토부",
+    "createdAt": "2026-12-07T08:57:00.000Z"
+  },
+  {
+    "id": "19799b51d98aae729757a56dc5ab4c58",
+    "source": "engdaily",
+    "title": "[마닐라 특집②]도화엔지니어링 “라구나 링로드, 제2의 페루 위한 교두보”",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24086",
+    "publishedAt": "2026-12-07T05:48:00.000Z",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-07T05:48:00.000Z"
+  },
+  {
     "id": "1134caac6700910960c02169c4bb604f",
     "source": "dnews",
     "title": "철도연 통신기술, 글로벌 표준특허로…아반시와 라이선스 계약",
@@ -281,6 +301,94 @@
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071053594210206",
     "publishedAt": "2026-12-07T03:00:00.000Z",
     "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "763454cb9161a502f24d7e8dfa6e7b9f",
+    "source": "dnews",
+    "title": "행복청, 카자흐 알라타우 신도시에 도시개발 노하우 전수",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071642065520312",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]행정중심복합도시건설청(행복청)이 카자흐스탄의 미래 성장거점 신도시에 한국의 도시개발 정책과 경험을 공유하며 국제협력 보폭을 넓혔다.행복청은 지난 4일 카자흐스탄 알마티주에서 현지 공무원과 도시개발 전문가 40여 명을 대상으로 행복도시 건설 경험을 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "7d6c374a976b5e5a7a8dde1dc731b213",
+    "source": "dnews",
+    "title": "삼표시멘트 동우회,‘2026 회원화합 한마당 축제’ 성료",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071444171660275",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "퇴직 임직원 부부동반 한자리 모여 감사패 등 시상부터 경품 추첨까지 [대한경제=김민수 기자] 삼표시멘트(대표이사 배동환ㆍ이원진)는 지난 5일 강원도 삼척시 삼표시멘트 삼척공장 대강당에서 ‘㈜삼표시멘트 동우회 2026 회원화합 부부동반 한마당 축제’를 개최했다고 7일 밝 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "90e70310c02f0f4ac8141adb7a1c4891",
+    "source": "dnews",
+    "title": "인천공항 5단계 확장 검토ㆍ청주공항 민간 활주로 착공 추진",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071439586390274",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]정부가 2026년부터 2030년까지 5년간 공항 개발에 총 16조4000억원을 투입하는 중장기 계획을 내놨다. 인천공항 제5활주로와 제3여객터미널을 건설하는 5단계 확장사업 추진 시기를 검토하고, 청주공항의 민간 전용 활주로 착공을 목표로 후속 ...",
+    "summary": null,
+    "filter": "공항",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "dc030288f27692d1ab4f4c6fba1c02be",
+    "source": "dnews",
+    "title": "[도시정비시장 풍향계] 광주 신가동 재개발, 시공사 선정 연기",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071606133880305",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "[대한경제=한형용 기자]삼성물산의 올해 막판 수주 사업지로 꼽힌 광주 신가동 재개발 사업의 시공사 선정 총회 일정이 불투명해졌다.7일 업계에 따르면 광주 신가동 재개발 조합은 19일로 예정했던 시공사 선정 총회를 연기하기로 했다. 기존 시공사업단(빛고을드림사업단, DL ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "3ac4feaf2fd2b5c8874165ff23994445",
+    "source": "dnews",
+    "title": "신성이엔지, 2027년 정기 임원 인사 … 서홍석 부사장 등 3명 승진",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071938491450330",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "[대한경제=이계풍 기자]신성이엔지는 영업·하이테크·제조 역량 강화를 위한 2027년 정기 임원 인사를 단행했다고 7일 밝혔다.이번 인사는 핵심 사업을 중심으로 리더십을 재정비해 내년도 수주 확대와 사업 실행력을 높이기 위한 것이다.영업본부장 서홍석 전무는 부사장으로 승 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "96be9b39ac33661caaba94f50a2c39ec",
+    "source": "dnews",
+    "title": "[인사] 대한건축사협회",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071547409000300",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "◇대한건축사협회 <승진> △사무처장 강주석〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "e50259281ecee54478868d0517427e37",
+    "source": "dnews",
+    "title": "전북건단련, 전북도와 지역건설산업 활성화 업무협약 체결",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071641049890310",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "[대한경제=김승수 기자]전북건설단체연합회(회장 소재철)는 7일 전북특별자치도(도지사 이원택)와 지역건설산업 활성화를 위한 업무협약(사진)을 체결했다.이번 협약에 따라 전북도와 전북건단련은 지역업체의 공동도급 비율 49% 이상, 하도급 비율을 70% 이상으로 높이는 것을 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "id": "5deaa4a1aeb5f9b0fa624cb44c48a3b8",
+    "source": "dnews",
+    "title": "제3회 대한민국을 빛낸 도시정비인의 밤 성료… 7개 부문 시상식",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071614407240307",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "content": "[대한경제=한상준 기자]대한민국 도시정비산업의 발전을 이끌어 온 전문가들이 한자리에 모여 한 해의 성과를 돌아보고 새로운 미래를 다짐했다.지난 4일 서울 강남구 호텔 리베라 서울 몽블랑홀에서 ‘2026 제3회 대한민국을 빛낸 도시정비인의 밤’ 행사가 성황리에 열렸다.이 ...",
     "summary": null,
     "filter": "soc",
     "createdAt": "2026-12-07T03:00:00.000Z"
