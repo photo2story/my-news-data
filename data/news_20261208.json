@@ -1,5 +1,25 @@
 [
   {
+    "id": "27a52ff20f4f771a485acc195bc1194c",
+    "source": "engdaily",
+    "title": "버스는 '글쎄', 철도는 '제발'…광역철도에만 관심 몰린 광역교통시행계획",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24095",
+    "publishedAt": "2026-12-08T09:11:00.000Z",
+    "summary": null,
+    "filter": "철도",
+    "createdAt": "2026-12-08T09:11:00.000Z"
+  },
+  {
+    "id": "23b6bf2a679dc0e0d9e73e3fb061c64d",
+    "source": "engdaily",
+    "title": "“돈 되는 BIM 증명”건화, AI·BIM 4관왕 비결 들어보니",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24094",
+    "publishedAt": "2026-12-08T07:54:00.000Z",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-08T07:54:00.000Z"
+  },
+  {
     "id": "711e4def37f802761746d3e762d03993",
     "source": "dnews",
     "title": "5차 광역교통시행계획 180건ㆍ149.6조…신규사업 32% 그쳐",
@@ -190,6 +210,72 @@
     "source": "dnews",
     "title": "서울시, 노후불량 하수관로 정비 국비 415억원 확보",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080941164000362",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "id": "dd5d9b3e27719faba8236edcd76f652b",
+    "source": "dnews",
+    "title": "한국종합기술홀딩스, 김영수 대표이사 재선임",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081106313150403",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "content": "85% 찬성 속 ‘압도적 신임’종업원지주社새 도약 이끈다[대한경제=전동훈 기자]김영수 한국종합기술홀딩스 대표이사가 출자 임직원들의 높은 지지를 받으며 연임에 성공했다.한국종합기술홀딩스는 지난 7일 치러진‘제4기 대표이사 선거’에서 김영수 대표가 재선임됐다고 8일 밝혔다 ...",
+    "summary": null,
+    "filter": "한국종합기술",
+    "createdAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "id": "d8930e2e1699e4abb0b3380901f50399",
+    "source": "dnews",
+    "title": "“현장 경험에 AI·BIM 결합”…ENG혁신 속도",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081504194400458",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "content": "도로 선형설계부터 터널 BIM 현업 엔지니어 개발기술 공유AI 도구 26개 전사 보급 추진내년 BIM 전문가 100명 육성[대한경제=전동훈 기자]토목 엔지니어링 전문기업 건화가 실무자 손에서 나온 인공지능(AI)ㆍ건설정보모델링(BIM) 기술을 한 데 모아 선보였다. 현 ...",
+    "summary": null,
+    "filter": "토목",
+    "createdAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "id": "6c0b89bcebcb50d0356d37cdd382819c",
+    "source": "dnews",
+    "title": "도화·유신·이산, 고속道 CM 3건 수주 초읽기",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081025500420382",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "content": "인천계양~강화ㆍ부산신항~김해제천~영월 구간 시공단계‘선점’총 886억 규모…9일 가격개찰 나서[대한경제=전동훈 기자]한국도로공사가 종합심사낙찰제 방식으로 발주한 총 886억원 규모의 고속도로 시공단계 건설사업관리(CM) 엔지니어링 3건의 주인이 윤곽을 드러냈다. 최대어 ...",
+    "summary": null,
+    "filter": "건설사업관리",
+    "createdAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "id": "1f92fdfa542355e02ee003b7ad46977e",
+    "source": "dnews",
+    "title": "행복청, 국가상징구역 ‘국민자문단 모두랑’ 해단식 개최",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081756404600516",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]행정중심복합도시건설청(행복청)은 8일 정부세종컨벤션센터 중연회장에서 세종 국가상징구역 ‘국민자문단 모두랑’ 해단식을 열어, 지난 10개월간의 활동 성과를 공유하고 국민제안서를 전달받았다고 밝혔다.‘국민자문단 모두랑’은 대통령세종집무실, 국회세종의 ...",
+    "summary": null,
+    "filter": "민자",
+    "createdAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "id": "d9322f3418c27f0c7c5e3e8c22e4819d",
+    "source": "dnews",
+    "title": "노원구, 보통교부세 제도 개선 ‘촉구’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081652283850502",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "id": "f1cf861539fe0a479c046563df6cfa38",
+    "source": "dnews",
+    "title": "강북구, 서울 유일 하천ㆍ계곡 정비 공모 선정…특교세 5억",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081650231420500",
     "publishedAt": "2026-12-08T03:00:00.000Z",
     "content": "",
     "summary": null,
