@@ -281,5 +281,16 @@
     "summary": null,
     "filter": "soc",
     "createdAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "id": "177a87792dfd2edcd3fdbb746d2480fa",
+    "source": "dnews",
+    "title": "[도시정비시장 풍향계] IPARK현대산업개발, 강변강서 재건축..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080941172460363",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-08T03:00:00.000Z"
   }
 ]
