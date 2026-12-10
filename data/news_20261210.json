@@ -1,5 +1,16 @@
 [
   {
+    "id": "69663c41fa32a42d441a3ab222c79022",
+    "source": "dnews",
+    "title": "국내외 기술 파트너와 맞손…건설업계, SMR 사업 수행 역량 강화",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081026426830385",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "대형 건설사들은 해외 소형모듈원자로(SMR) 시장 공략을 위해 국내외 전문기업ㆍ연구기관과 기술협력도 강화하고 있다. SMR은 표준화된 설계와 모듈화 시공, 공장 제작 등을 통해 공사 기간과 비용을 줄이는 것이 핵심이다. 건설사의 기술협력 강화는 시공 역량뿐 아니라 소재 ...",
+    "summary": null,
+    "filter": "건설업",
+    "createdAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
     "id": "9d226f5f9066527d3e6ccb67e0c6f2cd",
     "source": "dnews",
     "title": "대형 건설사 ‘SMR 동맹’ 가속… “글로벌 시장 선점”",
@@ -77,15 +88,37 @@
     "createdAt": "2026-12-10T03:00:00.000Z"
   },
   {
-    "id": "69663c41fa32a42d441a3ab222c79022",
+    "id": "1cae3eea58d762e8180663070fda1a06",
     "source": "dnews",
-    "title": "국내외 기술 파트너와 맞손…건설업계, SMR 사업 수행 역량 강화",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081026426830385",
-    "publishedAt": "2026-12-09T21:01:00.000Z",
-    "content": "대형 건설사들은 해외 소형모듈원자로(SMR) 시장 공략을 위해 국내외 전문기업ㆍ연구기관과 기술협력도 강화하고 있다. SMR은 표준화된 설계와 모듈화 시공, 공장 제작 등을 통해 공사 기간과 비용을 줄이는 것이 핵심이다. 건설사의 기술협력 강화는 시공 역량뿐 아니라 소재 ...",
+    "title": "[도시정비시장 풍향계] 분당 재건축 첫 시공사 입찰… 목련..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612100854194600721",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "",
     "summary": null,
-    "filter": "건설업",
-    "createdAt": "2026-12-09T21:01:00.000Z"
+    "filter": "입찰",
+    "createdAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
+    "id": "4a97faae610822532c1eb9ecf7f9a600",
+    "source": "dnews",
+    "title": "[도시정비시장 풍향계] 반포미도1차 재건축 2차 현장설명회..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612100915525810729",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
+    "id": "48077b3c4f26e69c90543393a0a0f5dc",
+    "source": "dnews",
+    "title": "[도시정비시장 풍향계] 여의도 진주 2차 현설… DL이앤씨 등..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612100946434380736",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-10T03:00:00.000Z"
   },
   {
     "id": "509648c9351700b088ebdf37ddb1072f",
