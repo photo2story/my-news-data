@@ -1,5 +1,15 @@
 [
   {
+    "id": "e6112e590e54202d42144d888dd973a1",
+    "source": "engdaily",
+    "title": "“못 돌려 받는다” ODA 발주처 대신 부가세 선납하는 엔지니어링사",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24115",
+    "publishedAt": "2026-12-10T09:47:00.000Z",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-10T09:47:00.000Z"
+  },
+  {
     "id": "e0f39a5e631a9c483fbf9025c6d1a220",
     "source": "dnews",
     "title": "건설근로자공제회, 전북개발공사와 업무협약 체결",
@@ -283,6 +293,50 @@
     "content": "",
     "summary": null,
     "filter": "수의계약",
+    "createdAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
+    "id": "545a61da921f9ffc7eba77d2262e136d",
+    "source": "dnews",
+    "title": "[뉴테크 포커스]대호스토퍼, 수도권 3단계 부단수 차단 기술경쟁 100% 승률",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612092050165910710",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "[대한경제=권혁용 기자]한국수자원공사의 상수도관 부단수 차단 기술시장에서 대호스토퍼의 독주가 이어졌다.대호스토퍼는 최근 끝난 수도권 3단계 광역상수도 노후관 개량사업의 부단수 차단공법 공모에서 100% 승률을 자랑하며 5건 사업에 특정공법사로 이름을 올렸다.부단수 차단 ...",
+    "summary": null,
+    "filter": "상수도",
+    "createdAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
+    "id": "eebb6ccc49769b526de239e7ce33cf4f",
+    "source": "dnews",
+    "title": "“자율주행 시대, 주차장·도로 비워 도시 모습 바꾼다”",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101449466370823",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "[대한경제=홍샛별 기자]자율주행 상용화가 자동차 산업을 넘어 주차장과 도로를 비워내는 공간 혁명을 촉발하는 데 따라,건설업계도 도시와 건축의 판을 새로 짜는 전환점에 대응해야 한다는 제언이 나왔다.10일 서울 논현동 건설회관에서 건설산업비전포럼 주최·한미글로벌 주관으로 ...",
+    "summary": null,
+    "filter": "건설업",
+    "createdAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
+    "id": "b15ee97f9f649382380a1edcfcd9988c",
+    "source": "dnews",
+    "title": "건설근로자공제회-협성문화재단, ‘2027년 협성장학생’ 20명 선발",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101700061680864",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "건설근로자공제회(이사장 장건)와 협성문화재단(이사장 박석귀)은 건설노동자의 대학생 자녀 학업 지원을 위해 ‘2027년 협성장학생’을 선발한다. 협성장학생 선발은양 기관이 업무협약을 통해 2011년부터 추진해 온 장학사업으로, 건설노동자 자녀가 학비 부담을 덜고 학업에 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-10T03:00:00.000Z"
+  },
+  {
+    "id": "776e88c01e89b494d19eb7eaf5376f38",
+    "source": "dnews",
+    "title": "금호건설, 바닥충격음 차단성능 ‘경량ㆍ중량 1급’ 인정 ..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101018534320751",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
     "createdAt": "2026-12-10T03:00:00.000Z"
   }
 ]
