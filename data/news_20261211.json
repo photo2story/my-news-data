@@ -1,5 +1,69 @@
 [
   {
+    "id": "b1beba6a1c2ecf9309ed03f217d211d9",
+    "source": "engdaily",
+    "title": "유신, 부산신항-김해 고속도로 등 2건 CM 기술평가 우위",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24126",
+    "publishedAt": "2026-12-11T05:51:00.000Z",
+    "summary": null,
+    "filter": "고속도로",
+    "createdAt": "2026-12-11T05:51:00.000Z"
+  },
+  {
+    "id": "972a43fd5cc7b0946de6a457bb6bd521",
+    "source": "engdaily",
+    "title": "'예타 통과' 진주-사천 국도 우회도로, 실시설계 착수",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24125",
+    "publishedAt": "2026-12-11T05:35:00.000Z",
+    "summary": null,
+    "filter": "실시설계",
+    "createdAt": "2026-12-11T05:35:00.000Z"
+  },
+  {
+    "id": "356a2fec8fa2b06ad84412e7e4dd2e24",
+    "source": "dnews",
+    "title": "SP 삼화, 세종문화회관 ‘툴루즈 로트렉 & 수잔 발라동’ 전시에 '아이생각 수성내부프로' 후원",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111429539640962",
+    "publishedAt": "2026-12-11T05:30:00.000Z",
+    "content": "[대한경제=서용원 기자]SP 삼화는 서울 세종문화회관 세종미술관에서 열리는 ‘툴루즈 로트렉 & 수잔 발라동: 몽마르트르의 화가들’ 전시에 페인트를 후원했다고 13일 밝혔다.이 전시는 한국과 프랑스 수교 140주년을 기념해 19세기 말 파리 몽마르트르의 낭만과 예술적 혁 ...",
+    "summary": null,
+    "filter": "수성",
+    "createdAt": "2026-12-11T05:30:00.000Z"
+  },
+  {
+    "id": "50bccd2af87493c6279a5222124bf3c4",
+    "source": "dnews",
+    "title": "KCL, 제33회 콘크리트 기술경연대회 및 기술유공자 시상식 개최",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111424325140959",
+    "publishedAt": "2026-12-11T03:00:00.000Z",
+    "content": "[대한경제=서용원 기자]한국건설생활환경시험연구원(KCL)은11일 서울 역삼동 한국과학기술회관 SC컨벤션센터에서 ‘제33회 콘크리트 기술경연대회 및 기술유공자 시상식’을 개최했다고 밝혔다.1994년 시작된 이 대회는 콘크리트 산업의 품질 향상과 기술 발전, 우수 기술인재 ...",
+    "summary": null,
+    "filter": "대회",
+    "createdAt": "2026-12-11T03:00:00.000Z"
+  },
+  {
+    "id": "234d565a18eb416fd1d100bb9cb2a5e2",
+    "source": "dnews",
+    "title": "해안건축 컨소시엄, 설계비 49억 ‘아산경찰병원’ 설계권 확보",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417400130635",
+    "publishedAt": "2026-12-11T03:00:00.000Z",
+    "content": "[대한경제=홍샛별 기자]해안종합건축사사무소(이하 해안건축) 컨소시엄이 총설계비 49억원 규모의 ‘아산경찰병원 건립사업’ 설계권을 거머쥐었다.9일 건축설계업계에 따르면 해안건축은 에스파스건축사사무소와 컨소시엄을 이뤄 참여한 경찰청 수요의 ‘아산경찰병원 건립사업 건축설계’ ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-11T03:00:00.000Z"
+  },
+  {
+    "id": "34e386fd46507d77f4aa7c7ae0f483bd",
+    "source": "dnews",
+    "title": "금강공업, ‘K-DEX 2026’서 PC 모듈러 간부숙소 전시",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110847544060892",
+    "publishedAt": "2026-12-11T03:00:00.000Z",
+    "content": "[대한경제=김민수 기자]금강공업㈜(대표이사 전호준)은 이달 8∼11일 경기 고양시 킨텍스에서 열리는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’에 참가했다고 밝혔다.이번 전시에서 금강공업은 신규 론칭한 건설 통합 브랜드 ‘오르디온(ORTHION)’을 선보였다. ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-11T03:00:00.000Z"
+  },
+  {
     "id": "237fe1b80af5222977f2181041543b40",
     "source": "dnews",
     "title": "메이사, 스마트건설 포럼 개최…“건설 AI 병목은 ‘현장 상태’ 데이터”",
@@ -62,16 +126,5 @@
     "summary": null,
     "filter": "9호선",
     "createdAt": "2026-12-11T00:56:00.000Z"
-  },
-  {
-    "id": "34e386fd46507d77f4aa7c7ae0f483bd",
-    "source": "dnews",
-    "title": "금강공업, ‘K-DEX 2026’서 PC 모듈러 간부숙소 전시",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110847544060892",
-    "publishedAt": "2026-12-10T23:54:00.000Z",
-    "content": "[대한경제=김민수 기자]금강공업㈜(대표이사 전호준)은 이달 8∼11일 경기 고양시 킨텍스에서 열리는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’에 참가했다고 밝혔다.이번 전시에서 금강공업은 신규 론칭한 건설 통합 브랜드 ‘오르디온(ORTHION)’을 선보였다. ...",
-    "summary": null,
-    "filter": "soc",
-    "createdAt": "2026-12-10T23:54:00.000Z"
   }
 ]
