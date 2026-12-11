@@ -1,5 +1,27 @@
 [
   {
+    "id": "237fe1b80af5222977f2181041543b40",
+    "source": "dnews",
+    "title": "메이사, 스마트건설 포럼 개최…“건설 AI 병목은 ‘현장 상태’ 데이터”",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110840129570890",
+    "publishedAt": "2026-12-11T03:00:00.000Z",
+    "content": "건설업계실무자 120여명 참석로봇ㆍLLM 로드맵 및 사례 공유[대한경제=김민수 기자] 공간 AI(인공지능) 기업 메이사(대표 최석원ㆍ김동영)는 지난 10일 서울 강남구 섬유센터에서 ‘공간 AI로 읽는 내일의 현장’을 주제로 스마트건설 포럼 ‘메이사 비욘드 2027’을 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-11T03:00:00.000Z"
+  },
+  {
+    "id": "a4b602c179bfdcc5888fc2a53faf7d13",
+    "source": "dnews",
+    "title": "차세대 전력ㆍ냉각 기술 선점…건설업계, AI 데이터센터 수주 승부수",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090959126160561",
+    "publishedAt": "2026-12-11T03:00:00.000Z",
+    "content": "인공지능(AI) 데이터센터의 전력 수요와 발열량이 커지면서 대형 건설사들은 차세대 전력ㆍ냉각 기술 확보에 나서고 있다. 전문기업과의 기술협력과 공동개발을 확대하고, 이를 설계ㆍ시공에 구현하는 역량을 높여 수주 경쟁력을 강화한다는 전략이다.10일 건설업계에 따르면 GS건 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-11T03:00:00.000Z"
+  },
+  {
     "id": "a9d76312c34f17291e262eba21964ce6",
     "source": "dnews",
     "title": "AI 데이터센터 특별법 시행 석 달 앞으로…신축ㆍ리트로핏 시장 확대되나",
@@ -22,14 +44,34 @@
     "createdAt": "2026-12-11T03:00:00.000Z"
   },
   {
-    "id": "a4b602c179bfdcc5888fc2a53faf7d13",
-    "source": "dnews",
-    "title": "차세대 전력ㆍ냉각 기술 선점…건설업계, AI 데이터센터 수주 승부수",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090959126160561",
-    "publishedAt": "2026-12-10T21:00:00.000Z",
-    "content": "인공지능(AI) 데이터센터의 전력 수요와 발열량이 커지면서 대형 건설사들은 차세대 전력ㆍ냉각 기술 확보에 나서고 있다. 전문기업과의 기술협력과 공동개발을 확대하고, 이를 설계ㆍ시공에 구현하는 역량을 높여 수주 경쟁력을 강화한다는 전략이다.10일 건설업계에 따르면 GS건 ...",
+    "id": "2e6d51a1e6bc63014ba4951953052d11",
+    "source": "engdaily",
+    "title": "석문산단 인입철도, 내년 상반기 발주…턴키 전망",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24123",
+    "publishedAt": "2026-12-11T00:58:00.000Z",
     "summary": null,
-    "filter": "AI",
-    "createdAt": "2026-12-10T21:00:00.000Z"
+    "filter": "턴키",
+    "createdAt": "2026-12-11T00:58:00.000Z"
+  },
+  {
+    "id": "67a6b02372eecc2a742bcd1d4537073b",
+    "source": "engdaily",
+    "title": "대광위, 9호선 4단계 연장사업 공정률 45%",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24122",
+    "publishedAt": "2026-12-11T00:56:00.000Z",
+    "summary": null,
+    "filter": "9호선",
+    "createdAt": "2026-12-11T00:56:00.000Z"
+  },
+  {
+    "id": "34e386fd46507d77f4aa7c7ae0f483bd",
+    "source": "dnews",
+    "title": "금강공업, ‘K-DEX 2026’서 PC 모듈러 간부숙소 전시",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110847544060892",
+    "publishedAt": "2026-12-10T23:54:00.000Z",
+    "content": "[대한경제=김민수 기자]금강공업㈜(대표이사 전호준)은 이달 8∼11일 경기 고양시 킨텍스에서 열리는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’에 참가했다고 밝혔다.이번 전시에서 금강공업은 신규 론칭한 건설 통합 브랜드 ‘오르디온(ORTHION)’을 선보였다. ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-10T23:54:00.000Z"
   }
 ]
