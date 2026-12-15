@@ -55,6 +55,48 @@
     "createdAt": "2026-12-15T03:00:00.000Z"
   },
   {
+    "id": "64136a96deb269b2ac973ef640f49631",
+    "source": "dnews",
+    "title": "종로구, 창신 9구역 재개발사업 시행자 지정 최종 승인",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150938277710301",
+    "publishedAt": "2026-12-15T00:38:00.000Z",
+    "content": "[대한경제=임성엽 기자]종로구(구청장 유찬종)는 ‘창신 9구역 재개발 사업시행자(신탁개발자) 지정’ 신청 건을 15일 최종 승인했다고 이날 밝혔다. 창신 9구역은 면적 14만3148.7㎡에 지하 5층, 지상 29층 규모로 조성된다. 임대 325세대를 포함해 모두 266 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-15T00:38:00.000Z"
+  },
+  {
+    "id": "8ded8a4baeb9adc63b70194b1aebb5f0",
+    "source": "engdaily",
+    "title": "대한토목학회, 제60대 회장으로 공정식 고려대 교수 선출",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24149",
+    "publishedAt": "2026-12-15T00:28:00.000Z",
+    "summary": null,
+    "filter": "토목",
+    "createdAt": "2026-12-15T00:28:00.000Z"
+  },
+  {
+    "id": "cdbe46668394a3f1a609e4b5ea55f383",
+    "source": "dnews",
+    "title": "건설근로자공제회, 특성화고 건설기능훈련 수기 공모",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150900146030286",
+    "publishedAt": "2026-12-15T00:18:00.000Z",
+    "content": "건설근로자공제회(이사장 장건)는 특성화고 연계 건설기능훈련에 참여한 학생 28명을 대상으로 수기 공모전을 개최했다고 15일 밝혔다. 우수작을 선정해 고용노동부 장관상과 공제회 이사장상을 수여하며, 시상은 오는 24일까지 각 학교에서 자체적으로 진행한다.공제회는 고용노동 ...",
+    "summary": null,
+    "filter": "노동부",
+    "createdAt": "2026-12-15T00:18:00.000Z"
+  },
+  {
+    "id": "39c104653e3f022ec2b500b7c28c6087",
+    "source": "engdaily",
+    "title": "“조경인재 발굴” 한국종합기술, 대학생 조경 아이디어 경진대회",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24147",
+    "publishedAt": "2026-12-15T00:14:00.000Z",
+    "summary": null,
+    "filter": "대회",
+    "createdAt": "2026-12-15T00:14:00.000Z"
+  },
+  {
     "id": "16e68dcd50019cb3c128649015a21a09",
     "source": "dnews",
     "title": "대보그룹, 공채 18기 신입사원 수료식 개최",
