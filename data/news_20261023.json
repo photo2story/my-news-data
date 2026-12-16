@@ -227,5 +227,16 @@
     "summary": null,
     "filter": "soc",
     "createdAt": "2026-10-23T03:00:00.000Z"
+  },
+  {
+    "id": "d27bbd8e109b96626fd8ddafaf5232d9",
+    "source": "dnews",
+    "title": "탄소제품 시장 진출, '표준·인증'이 열쇠다",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202610232109433570942",
+    "publishedAt": "2026-10-23T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-10-23T03:00:00.000Z"
   }
 ]
