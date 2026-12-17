@@ -1,5 +1,26 @@
 [
   {
+    "id": "12f3acd41e6129d6dc19a52376bae2b2",
+    "source": "engdaily",
+    "title": "“자율근무제 완전 구현하겠다” 통합 AI 구축 나선 태조엔지니어링",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24167",
+    "publishedAt": "2026-12-17T13:23:00.000Z",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-17T13:23:00.000Z"
+  },
+  {
+    "id": "6d392343f674cb877e6b5b0fc3eae4f0",
+    "source": "dnews",
+    "title": "선진엔지니어링, 정보취약계층에 전산장비 319대 기증",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171104023650743",
+    "publishedAt": "2026-12-17T08:56:00.000Z",
+    "content": "2015년부터 이어온 ‘사랑의 PC’ 나눔 정보격차 해소와 자원순환 기여[대한경제=전동훈 기자]선진엔지니어링종합건축사사무소(이하 선진엔지니어링)는 지난 15일 경기도 과천시 본사에서 ‘사랑의 PC 기증식’을 열고 한국IT복지진흥원에 PC, 노트북 등 노후 전산장비 총 ...",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-17T08:56:00.000Z"
+  },
+  {
     "id": "2207d701e421e6688b29e6bd9cfb89f8",
     "source": "dnews",
     "title": "건설근로자공제회, 한국폴리텍Ⅴ대학과 호남권 첨단산업 건설기능인력 양성 협력",
@@ -404,6 +425,50 @@
     "content": "[대한경제=김승수 기자]대한전문건설협회(중앙회 회장 윤학수)는 100년 전문건설기업 육성과 차세대 경영인의 성공적인 가업승계를 지원하기 위해 차세대 CEO 과정 제3기 교육생을 모집(포스터)한다고 16일 밝혔다.이번 제3기 과정은 차세대 경영인들이 전문건설기업의 특성에 ...",
     "summary": null,
     "filter": "한전",
+    "createdAt": "2026-12-17T03:00:00.000Z"
+  },
+  {
+    "id": "8fbd037be74ef4cd4cc5a9d9e84b2ba8",
+    "source": "dnews",
+    "title": "공사중지·결함 통보 의무…건설ENG, 잇단 입법에 부담",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141455015340219",
+    "publishedAt": "2026-12-17T03:00:00.000Z",
+    "content": "범여권, 건설기술진흥법 개정안 발의사고조사 권한 확대ㆍ형사처벌 강화“의무ㆍ책임 과도…실효성 의문”[대한경제=전동훈 기자]건설현장의 안전관리를 강화하는 입법이 쏟아져 건설엔지니어링업계가 부담을 호소하고 있다. 감독기관의 권한과 공사 참여자의 형사책임을 강화하는 데 치중해 ...",
+    "summary": null,
+    "filter": "건설엔지니어링",
+    "createdAt": "2026-12-17T03:00:00.000Z"
+  },
+  {
+    "id": "4006a1bf64505f6c89c686b068cd6258",
+    "source": "dnews",
+    "title": "[인사] HJ중공업",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171504402810834",
+    "publishedAt": "2026-12-17T03:00:00.000Z",
+    "content": "◇HJ중공업 <선임> △상무보 전국일 오성덕 송우근 <승진> △전무A 나승균 △전무B 주휘중 △상무 김태훈 정회경 이수진 맹인영 이석호 신영재 최승기〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-17T03:00:00.000Z"
+  },
+  {
+    "id": "e7c76116a915e44c21bc3b50751973b0",
+    "source": "dnews",
+    "title": "[인사] 현대건설",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171429409920820",
+    "publishedAt": "2026-12-17T03:00:00.000Z",
+    "content": "◇현대건설<부사장 승진> △김재영 HMG건설기술연구원장 △구영철 PI본부장<전무 승진> △임낙호 토목사업본부장<상무 신규 선임> △강승훈 재무관리실장 △고승희 플랜트견적수행실장 △김성관 도시미래가치구현실장 △김영삼 토목사업기획실장 △박성하 도시미래가치사업1실장 겸 압구 ...",
+    "summary": null,
+    "filter": "토목",
+    "createdAt": "2026-12-17T03:00:00.000Z"
+  },
+  {
+    "id": "72031f3116c3d454db3bc3a9db65cbe1",
+    "source": "dnews",
+    "title": "평택 위험물 창고서 선반 붕괴로 작업자 2명 고립",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171904163280879",
+    "publishedAt": "2026-12-17T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
     "createdAt": "2026-12-17T03:00:00.000Z"
   },
   {
