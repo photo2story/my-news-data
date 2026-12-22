@@ -1,5 +1,112 @@
 [
   {
+    "id": "1a8f6256b8b790e2b19cbc26c2822801",
+    "source": "engdaily",
+    "title": "[인터뷰]박승훈 위즈코어 대표 “AI시대, 경력보다 디테일이 경쟁력”",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24190",
+    "publishedAt": "2026-12-22T05:43:00.000Z",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-22T05:43:00.000Z"
+  },
+  {
+    "id": "e59b83da994cc02aa84d33b7d6f98b69",
+    "source": "engdaily",
+    "title": "한국종합기술+일신, 함양-울산 고속도로 2공구 수주 예약",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24191",
+    "publishedAt": "2026-12-22T05:42:00.000Z",
+    "summary": null,
+    "filter": "고속도로",
+    "createdAt": "2026-12-22T05:42:00.000Z"
+  },
+  {
+    "id": "e9d9c6e46aaa0c3c9a7316e9b300fb34",
+    "source": "dnews",
+    "title": "제1차 철도 지하화 종합계획 확정…서울ㆍ인천 등 전국 12개 구간 추진",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221409239880428",
+    "publishedAt": "2026-12-22T05:09:00.000Z",
+    "content": "[대한경제=이재현 기자]경부선 서울역∼금천구청역과 경인선 온수역∼인천역 등 전국 12개 지상철도 구간이 지하화되거나 상부 데크화 방식으로 통합 개발된다. 철길이 내려간 자리와 인근 부지는 업무ㆍ상업ㆍ주거ㆍ공공시설로 탈바꿈할 전망이다.국토교통부는 이 같은 내용을 담은 ‘ ...",
+    "summary": null,
+    "filter": "철도",
+    "createdAt": "2026-12-22T05:09:00.000Z"
+  },
+  {
+    "id": "615077b273bd5bad0b25f316b85866a0",
+    "source": "engdaily",
+    "title": "화성 동탄트램, 주요 시설물 설계 구체화",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24189",
+    "publishedAt": "2026-12-22T04:42:00.000Z",
+    "summary": null,
+    "filter": "트램",
+    "createdAt": "2026-12-22T04:42:00.000Z"
+  },
+  {
+    "id": "616ca0ac9a7d2363f626fecb32e9997a",
+    "source": "dnews",
+    "title": "‘인천 내항 재개발사업’ 23일 착공식 개최",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612220902260510330",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]해양수산부는 23일 오전 10시 인천 상상플랫폼에서 ‘인천항 내항 1ㆍ8부두 재개발사업’ 착공식을 개최한다고 22일 밝혔다.이날 행사에는 황종우 해양수산부 장관과 박찬대 인천광역시장을 비롯해 지역 국회의원과 관계자, 시민 등 약 300명이 참석할 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "93de834a478b247193e58fd0225d5754",
+    "source": "dnews",
+    "title": "광주~강진 30분대 생활권 시대…강진~광주 고속도로 24일 개통",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612220858125440326",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]국토교통부는 24일 오전 10시 국가간선도로망 남북2축을 구성하는 ‘강진~광주 고속도로(고속국도 제255호)를 개통한다고 22일 밝혔다.강진~광주 고속도로는 전남광주통합특별시 강진군 작천면에서 서구 벽진동까지 총연장 51.1km의 왕복 4차로 신 ...",
+    "summary": null,
+    "filter": "고속도로",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "e4beb43c2f93a1d84e1e511fb8e180a4",
+    "source": "dnews",
+    "title": "GS건설, 포스코이앤씨와 5719억원 규모 필리핀 라구나호 호반도로 건설공사 공동 수주",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612220926012130337",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "라구나호 연안 왕복 4∼6차로 도로 약 10㎞ 신설 공사GS건설 지분 55% 한화 약 3146억원…EDCF 재원 사업[대한경제=김민수 기자] GS건설은 필리핀 공공사업도로부(DPWH)가 발주한 ‘라구나호 호반도로(LLRN) 스테이지1–CP1B’ 건설공사 계약을 체결했다 ...",
+    "summary": null,
+    "filter": "도로",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "1653c652d3e02d2201bcfe1015843cd8",
+    "source": "dnews",
+    "title": "수색-광명 고속鐵 기본설계 발주 초읽기",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612170157167150681",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "철도공단, 4개 공구 사전규격 공개 총 설계비 392억…이달 말 본공고[대한경제=전동훈 기자]총사업비 3조원을 웃도는 ‘수색∼광명 고속철도 건설사업’이 기본설계를 시작으로 본궤도에 오른다. 400억원에 육박하는 설계 물량이 한꺼번에 풀리면서 철도 분야 주요 엔지니어링사 ...",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "b01f9f9157aae1507905b17ce1121699",
+    "source": "dnews",
+    "title": "SK에코플랜트, 용인 반도체 클러스터 인근 마을회관 개보수",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612220917123970333",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "[대한경제=김수정 기자] SK에코플랜트는 경기도 용인시 처인구 원삼면 두창1리 황토현마을회관에서 노후시설 개보수 사업 완공식을 개최했다고 22일 밝혔다.이번 사업은 반도체 클러스터 조성 현장 인근 주민들의 생활환경 개선과 복지 증진을 위한 사회공헌활동의 일환이다. SK ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "0249f091777403154699d60a0a58d4ed",
+    "source": "dnews",
+    "title": "건설업 수익성 개선에도 차입 부담 커져…평균이자율 5% 넘어",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181807212230012",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "건설업의 매출과 수익성이 개선됐지만 차입 부담은 오히려 커진 것으로 나타났다. 부채비율과 차입금의존도가 동반 상승한 가운데 차입금평균이자율도 5%를 넘어섰다.21일 한국건설산업연구원이 내놓은 ‘2026년 3분기 건설업 기업경영분석’에 따르면 올 3분기 건설업 매출액증가 ...",
+    "summary": null,
+    "filter": "건설업",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
     "id": "e8522a3a5669004af0296f9fbc0e5718",
     "source": "dnews",
     "title": "GTX 삼성역 80개 기둥 ‘강판ㆍ모르타르’ 이중 무장…내년 5~6경 무정차 통과",
@@ -44,17 +151,6 @@
     "createdAt": "2026-12-22T03:00:00.000Z"
   },
   {
-    "id": "ed42fb9a5e0d502d0327a63b4d04a54a",
-    "source": "dnews",
-    "title": "한전, 종심제 고난이도 공사 입찰심사 간소화",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211137164620166",
-    "publishedAt": "2026-12-22T03:00:00.000Z",
-    "content": "평택-화성 전기공급시설 전력구종심제 일반공사 심사기준 적용한전, 전력망 적기 건설 위해 변경반도체 팹ㆍAIDC로 전력 수요 급증시장서도 속도감 있게 추진 목소리[대한경제=박흥순 기자]한국전력이 종합심사낙찰제 전력구공사의 입찰심사를 간소화하며 전력망 건설에 속도를 내고 ...",
-    "summary": null,
-    "filter": "AI",
-    "createdAt": "2026-12-22T03:00:00.000Z"
-  },
-  {
     "id": "256c8e02183d9ac62ef0261775d68d35",
     "source": "dnews",
     "title": "도면 속 공사 물량 AI가 뽑는다…건설업계, 적산 업무 자동화 속도",
@@ -77,6 +173,17 @@
     "createdAt": "2026-12-22T03:00:00.000Z"
   },
   {
+    "id": "98a6405a8df505e95efb4823dbe9c27d",
+    "source": "dnews",
+    "title": "서울시 ‘신혼부부 임차보증금 이자지원’에 토스뱅크 합류… 23일부터 비대면 신청",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221415377550433",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "[대한경제=임성엽 기자]서울시가 ‘신혼부부 임차보증금 이자지원’ 협약은행에 인터넷전문은행인 토스뱅크를 추가해 맞벌이 부부 등의 대출 신청 편의를 높인다.서울시는 23일부터 기존 국민·신한·하나은행에 더해 토스뱅크에서도 이자지원 대출을 신청할 수 있도록 협약은행을 확대한 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
     "id": "5b7c60d06f990a94c10a207e7c14671e",
     "source": "dnews",
     "title": "재초환 폐지 ‘삭발’ 조합장들, 吳 시장 만난다",
@@ -88,14 +195,56 @@
     "createdAt": "2026-12-22T03:00:00.000Z"
   },
   {
-    "id": "0249f091777403154699d60a0a58d4ed",
+    "id": "77ff79e1ddfe9dd64debb071ba79904d",
     "source": "dnews",
-    "title": "건설업 수익성 개선에도 차입 부담 커져…평균이자율 5% 넘어",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181807212230012",
-    "publishedAt": "2026-12-21T21:00:00.000Z",
-    "content": "건설업의 매출과 수익성이 개선됐지만 차입 부담은 오히려 커진 것으로 나타났다. 부채비율과 차입금의존도가 동반 상승한 가운데 차입금평균이자율도 5%를 넘어섰다.21일 한국건설산업연구원이 내놓은 ‘2026년 3분기 건설업 기업경영분석’에 따르면 올 3분기 건설업 매출액증가 ...",
+    "title": "TS, 폐자동차 시트 소파로 재탄생…취약계층 시설에 50개 전달",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221415376750432",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]한국교통안전공단(TS)은 자동차 튜닝 과정에서 탈거돼 폐기되는 시트를 소파로 새활용해 장애인 및 사회적 취약계층 이용시설에 전달했다고 22일 밝혔다.이번 활동은 TS가 2024년부터 자원순환과 사회공헌을 결합해 추진 중인 업사이클링(새활용) 특화 ...",
     "summary": null,
-    "filter": "건설업",
+    "filter": "soc",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "ad669a824a805ce0dcb77d0e32b6a9c4",
+    "source": "dnews",
+    "title": "[부음]김하희(OBS 정치부 기자)씨 외숙부상",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221100029090372",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "▲이홍석(전 서울대학교 교수)씨 별세, 배은상 씨(전 고려대학교 교수)배우자상, 이상윤(삼양사 부사장)ㆍ민정ㆍ소영(을지병원 신장내과 교수) 씨 부친상, 이형철(한양대학교 교수)ㆍ김승현(고려대학교 안과 교수) 씨 장인상, 백승희 씨(김안과 안과 전문의) 시부상, 김하희 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "29dae480a08dfa79f251e9ca3bf054a6",
+    "source": "engdaily",
+    "title": "12월 4주 엔지니어링 주간 입낙찰 동향",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24187",
+    "publishedAt": "2026-12-22T01:33:00.000Z",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-22T01:33:00.000Z"
+  },
+  {
+    "id": "cd31262e0f71bfcd252dfa815bdea7d0",
+    "source": "engdaily",
+    "title": "국토부, GTX-A 삼성역 기둥보강 방향으로 사실상 '최종 가닥'",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24186",
+    "publishedAt": "2026-12-22T00:32:00.000Z",
+    "summary": null,
+    "filter": "GTX",
+    "createdAt": "2026-12-22T00:32:00.000Z"
+  },
+  {
+    "id": "ed42fb9a5e0d502d0327a63b4d04a54a",
+    "source": "dnews",
+    "title": "한전, 종심제 고난이도 공사 입찰심사 간소화",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211137164620166",
+    "publishedAt": "2026-12-21T21:00:00.000Z",
+    "content": "평택-화성 전기공급시설 전력구종심제 일반공사 심사기준 적용한전, 전력망 적기 건설 위해 변경반도체 팹ㆍAIDC로 전력 수요 급증시장서도 속도감 있게 추진 목소리[대한경제=박흥순 기자]한국전력이 종합심사낙찰제 전력구공사의 입찰심사를 간소화하며 전력망 건설에 속도를 내고 ...",
+    "summary": null,
+    "filter": "AI",
     "createdAt": "2026-12-21T21:00:00.000Z"
   }
 ]
