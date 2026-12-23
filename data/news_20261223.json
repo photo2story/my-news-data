@@ -1,5 +1,26 @@
 [
   {
+    "id": "94ce9eb10f96e1798e8eaa60edda1f13",
+    "source": "engdaily",
+    "title": "도로기술사회, 취약계층에 후원금 전달",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24207",
+    "publishedAt": "2026-12-23T09:11:00.000Z",
+    "summary": null,
+    "filter": "도로",
+    "createdAt": "2026-12-23T09:11:00.000Z"
+  },
+  {
+    "id": "14dfb953a5593d077d5169ac10b3ee0d",
+    "source": "dnews",
+    "title": "강진∼광주 고속도로, 개통식 개최",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231605135550668",
+    "publishedAt": "2026-12-23T07:42:00.000Z",
+    "content": "[대한경제=안재민 기자] 광주와 전남 중남부권을 잇는 강진∼광주 고속도로가 개통된다.국토교통부와 한국도로공사는 23일 오전 11시 나주시 봉황면 나주주차장에서 ‘고속국도 제255호 강진∼광주선 개통식’을 개최했다.이날 행사에는 정의경 국토교통부 제2차관과 민형배 전남광 ...",
+    "summary": null,
+    "filter": "고속도로",
+    "createdAt": "2026-12-23T07:42:00.000Z"
+  },
+  {
     "id": "b430654e5d2481e80168c4a9e942eb4a",
     "source": "dnews",
     "title": "고준위 방폐장 부지 선정 등에 5년간 2.5조 투입",
@@ -316,6 +337,61 @@
     "content": "",
     "summary": null,
     "filter": "지하철",
+    "createdAt": "2026-12-23T03:00:00.000Z"
+  },
+  {
+    "id": "6d796f06559009b53139c4254ae2c79c",
+    "source": "dnews",
+    "title": "아이디어정보기술, AI로 건설현장 자재 수요 예측…시공사·공급사 잇는다",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210824169450088",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "content": "자재 소요 물량·투입 시기 분석해 신규 영업 지원 도시정비사업·민간 건설시장으로 서비스 확대[대한경제=안재민 기자]인공지능(AI)을 활용해 건설현장별로 필요한 자재의 종류와 물량, 투입 시기를 미리 파악해 자재 공급업체에 제공하는 서비스가 나온다. 시공사는 자재 구매에 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-23T03:00:00.000Z"
+  },
+  {
+    "id": "066e8a69a38569d89c28b3e6165e68f1",
+    "source": "dnews",
+    "title": "[부고] 이근우(대한경제 산업부 기자)씨 모친상",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612232346172480702",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "content": "▲유재분씨 별세, 이재한씨 부인상, 이근우(대한경제 산업부 기자)ㆍ선화씨 모친상, 서윤철씨 장모상=23일, 순천향천안장례식장 특1호실, 발인 26일 오전 7시 (041)570-2444〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-23T03:00:00.000Z"
+  },
+  {
+    "id": "7d4feb14fba2a72b86f370bd7c73b800",
+    "source": "dnews",
+    "title": "HS화성, 대구사회복지공동모금회에 2억 기부",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231641542640679",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "content": "[대한경제=황은우 기자]HS화성은 대구사회복지공동모금회에 성금 2억원을 전달했다고 23일 밝혔다.이번 성금은 지역 저소득 가정과 독거노인, 아동ㆍ청소년 등을 위한 복지 사업과 사회복지시설 지원에 쓰일 예정이다. HS화성은 2013년부터 매년성금을 기탁해오고 있다.이종원 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-23T03:00:00.000Z"
+  },
+  {
+    "id": "fb029bb9d9309dfe2757941ae4a4e849",
+    "source": "dnews",
+    "title": "[르포] 건설현장 360도 동영상으로 기록",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231112565230569",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-23T03:00:00.000Z"
+  },
+  {
+    "id": "c7f1a6da46f5c0158738a57f1d5d3845",
+    "source": "dnews",
+    "title": "영등포 경부선 철도지하화 첫 종합계획 반영",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231633117150674",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "철도",
     "createdAt": "2026-12-23T03:00:00.000Z"
   },
   {

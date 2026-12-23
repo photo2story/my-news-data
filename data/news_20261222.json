@@ -316,6 +316,28 @@
     "createdAt": "2026-12-22T03:00:00.000Z"
   },
   {
+    "id": "bb276ab1d555e2ae6aa73241809ca8ed",
+    "source": "dnews",
+    "title": "해 넘기는 ‘모듈러 특별법’…내년 재추진",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221400539510414",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
+    "id": "c869986db2ffdb81bcbed1591f1f8a80",
+    "source": "dnews",
+    "title": "HUG, 임대리츠 회사채 ‘리코본드’ 첫 발행…1000억원 규모",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221039439730363",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-22T03:00:00.000Z"
+  },
+  {
     "id": "29dae480a08dfa79f251e9ca3bf054a6",
     "source": "engdaily",
     "title": "12월 4주 엔지니어링 주간 입낙찰 동향",
