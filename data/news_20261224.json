@@ -1,5 +1,27 @@
 [
   {
+    "id": "96d352e10d7ac9fc2bf576ac876da079",
+    "source": "dnews",
+    "title": "“2000억 손실금, 누구 몫?”…GTX-A 삼성역 2단계 소송전 뇌관",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221340496590402",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "[대한경제=임성엽 기자]GTX-A 삼성역 철근 누락 공방이 안전성 논란에서 2000억원 안팎으로 늘어날 ‘운영 손실금 분담’ 문제로 옮겨가고 있다. 정부가 늘어나는 손실 보전금을 서울시에 청구하겠다는 방침을 공식화하면서 국토부와 서울시, 시공사인 현대건설로 이어지는 대 ...",
+    "summary": null,
+    "filter": "GTX",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "dd106a25044cc1fb05c8ab644f5a7c0e",
+    "source": "dnews",
+    "title": "CSO 선임해도 CEO 책임 못 피한다…중처법 개정안 발의에 건설업계 반발",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231300182970594",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "서왕진 의원, 경영책임자 정의 명확화 법안 발의…CEO 책임 유지 명문화건설업계 “입법 취지 배치·안전경영 전문화 저해”…책임 중첩 우려[대한경제=정석한 기자]안전보건최고책임자(CSO)를 선임하더라도 최고경영자(CEO)의 중대재해처벌법상 책임이 면책되지 않는다는 점을 ...",
+    "summary": null,
+    "filter": "중대재해처벌법",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
     "id": "5a85b317f2a7af33ddf038a829ba4713",
     "source": "dnews",
     "title": "노후 SOC 새 먹거리…‘운영형 민자’ 뜬다",
@@ -66,6 +88,17 @@
     "createdAt": "2026-12-24T03:00:00.000Z"
   },
   {
+    "id": "4e2298426c6eb30dc05894c61aa5de66",
+    "source": "dnews",
+    "title": "[부고] 정환오(SM삼환기업 대표이사)씨 부친상",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231629352280673",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "▲정태문씨 별세, 정환오(SM삼환기업 대표이사)씨 부친상＝23일, 부산대학교병원 장례식장 특1호실, 발인 25일 오전 5시30분, 장지 부산영락공원.",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
     "id": "74ef32481c9a19c4da4ddff51301fd9c",
     "source": "dnews",
     "title": "전문조합, 2027 경영전략 보고회 개최",
@@ -99,15 +132,15 @@
     "createdAt": "2026-12-24T03:00:00.000Z"
   },
   {
-    "id": "dd106a25044cc1fb05c8ab644f5a7c0e",
+    "id": "4a1fa6f5507a55996a093bfcb3c9c9e4",
     "source": "dnews",
-    "title": "CSO 선임해도 CEO 책임 못 피한다…중처법 개정안 발의에 건설업계 반발",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231300182970594",
-    "publishedAt": "2026-12-23T21:00:00.000Z",
-    "content": "서왕진 의원, 경영책임자 정의 명확화 법안 발의…CEO 책임 유지 명문화건설업계 “입법 취지 배치·안전경영 전문화 저해”…책임 중첩 우려[대한경제=정석한 기자]안전보건최고책임자(CSO)를 선임하더라도 최고경영자(CEO)의 중대재해처벌법상 책임이 면책되지 않는다는 점을 ...",
+    "title": "[인사]신한투자증권",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612240902129550718",
+    "publishedAt": "2026-12-24T00:45:00.000Z",
+    "content": "◇신한투자증권<부사장 승진> △신한Premier영업그룹장 임혁 △경영지원그룹장 이재성<그룹장 승진> △신한Premier플랫폼그룹장 이경길<전무 승진> △신한PremierPWM본부장 김노근 △기업금융1본부장 권용현 △프로세스혁신본부장 황진영 △투자상품본부장 권영대<상무 ...",
     "summary": null,
-    "filter": "중대재해처벌법",
-    "createdAt": "2026-12-23T21:00:00.000Z"
+    "filter": "soc",
+    "createdAt": "2026-12-24T00:45:00.000Z"
   },
   {
     "id": "bd1a1f9764757d616d9052735bbb9194",
