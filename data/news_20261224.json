@@ -1,5 +1,36 @@
 [
   {
+    "id": "abfff4e9c6baf2a324808dd76d134c1f",
+    "source": "dnews",
+    "title": "[인사] KB자산운용",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241932338900806",
+    "publishedAt": "2026-12-24T10:32:00.000Z",
+    "content": "KB자산운용 ◇전무 승진 △글로벌멀티에셋본부장 류범준 △LDI운용본부장 주경섭◇전무 신규 선임△준법추진본부장 김희철 △소비자보호본부장 석명수〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T10:32:00.000Z"
+  },
+  {
+    "id": "e9633cdcc1eebbe650e39b19978961f6",
+    "source": "engdaily",
+    "title": "한국종합기술, 양주용암 연료전지 발전사업 EPC 계약 체결",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24217",
+    "publishedAt": "2026-12-24T08:39:00.000Z",
+    "summary": null,
+    "filter": "한국종합기술",
+    "createdAt": "2026-12-24T08:39:00.000Z"
+  },
+  {
+    "id": "64f35b329c9c6359ced1869479489018",
+    "source": "engdaily",
+    "title": "태조, 물망초에 1,000만원 후원금 전달",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24216",
+    "publishedAt": "2026-12-24T06:59:00.000Z",
+    "summary": null,
+    "filter": "태조",
+    "createdAt": "2026-12-24T06:59:00.000Z"
+  },
+  {
     "id": "96d352e10d7ac9fc2bf576ac876da079",
     "source": "dnews",
     "title": "“2000억 손실금, 누구 몫?”…GTX-A 삼성역 2단계 소송전 뇌관",
@@ -130,6 +161,116 @@
     "summary": null,
     "filter": "건설사업관리",
     "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "b0d33aa8e28a2274ed9735caa864f187",
+    "source": "dnews",
+    "title": "계룡건설, 서울시립도서관 건립공사 수주 유력",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231059515920562",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "행정중심복합도시 자동크린넷 5-2차 시설공사, 브니엘네이처 품에[대한경제=안재민 기자] 계룡건설이 1272억원 규모의 ‘서울시립도서관(동대문) 건립공사’ 수주에 유리한 고지를 점령했다.23일 관련 업계에 따르면 서울시가 지난 22일 실시설계 기술제안입찰 방식의 이 공사 ...",
+    "summary": null,
+    "filter": "실시설계",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "299c91cab17a73a835385f2cbf869747",
+    "source": "dnews",
+    "title": "오승록 전 노원구청장 “콘텐츠만 좋으면 작은 공간도 명소… 결국 구청장 의지 문제”",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241748269450798",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "[대한경제=임성엽 기자]오승록 전 노원구청장(현 광운대 교수)이 일선 공직자들에게 “규모가 작더라도 콘텐츠만 좋으면 관광객이 찾아온다”며 기존 자원을 새롭게 바라보는 행정의 시선과 단체장의 확고한 추진 의지를 강조했다.오 교수는 23일 서울 서대문구청에서 열린 명사특강 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "48f0cb3142e53f28c8976dd518b450cb",
+    "source": "dnews",
+    "title": "[인사] 키움증권",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241726170660794",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "◇키움증권 <부장 승진> △감사팀 박준영 △리스크감리파트 신건영 △경영기획팀 황재민 △글로벌전략팀 양용석 △AIX팀 이주환 △경영분석팀 김진상 △키움증권USA 방민 △재무팀 오훈석 △세무파트 성기혁 △PR팀 김봉주 △ESG추진팀 김정욱 △자산관리CX혁신팀 박예나 △랩솔 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "bd0714ffc1fa28d2654b807e0a4c8e2f",
+    "source": "dnews",
+    "title": "[인사] LS증권",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241728401940795",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "◇LS증권<본부장 선임> △Trading Solution본부 황영순 △채권본부 최용태 △금융소비자보호본부 강두석<실장 선임> △전략운용실 이태규 △IB금융1실 공준호 △IB금융2실 성지빈 △대차운용실 이정호 △감사실 정덕화<팀장 선임> △알파운용팀 최교순 △IB금융1팀 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "8afc360a3d4e1e4930aed387f3880f01",
+    "source": "dnews",
+    "title": "IPARK현대산업개발, 경기 광주ㆍ인천ㆍ청주에 ‘쌀 나눔’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241702422660791",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "[대한경제=이종무 기자]HDC그룹 IPARK현대산업개발은 연말을 맞아 경기 광주, 인천 미추홀구, 충북 청주 등 전국 각지에 ‘사랑의 쌀’을 전달했다고 24일 밝혔다.IPARK현대산업개발은 전날 광주에, 지난 21일에는 미추홀구와 청주에 각각 쌀을 기부했다. 겨울철 경 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "85aecbe09d03ab8e3aa1c71a32782f90",
+    "source": "dnews",
+    "title": "[인사] 신영그룹",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241643566000789",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "◇신영<승진>△재경부문 대표 최광철 사장△재경본부 최영훈 상무<선임>△마케팅부문 대표 정동희 부사장◇신영대농개발<선임>△대표 정무경 전무◇신영씨앤디<승진>△공사본부 이영수 상무〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "f40dcea9af511c26bd5518a16325d24e",
+    "source": "dnews",
+    "title": "호반그룹, 육군 3군단 초급간부 숙소에 세탁기 60대 기부",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241653205260790",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "장병에게는 간식 3000인분 제공1사 1병영 협약 이후 지속 후원[대한경제=이종무 기자]호반그룹은 강원 인제 육군 3군단에 후원 물품을 전달했다고 24일 밝혔다. 초급 간부 숙소에 세탁기 60대를 기부하는 한편, 장병을 위해서는 푸드트럭을 지원해 음료와 간식 3000명 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "c629c02800326f35fca0f90a5eed62f0",
+    "source": "dnews",
+    "title": "대우건설, 수소연료전지 등 신에너지사업 확대",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612240911210100723",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "대우건설(대표 이강석)이 미래 신성장동력으로 수소연료전지 등 신에너지사업을 본격 확대하고 있다. 대우건설은 “지난 21일 보령시, 한국수소연료전지산업협회와 신재생에너지사업 육성 및 지역경제 활성화를 위한 업무협약(MOU)을 체결했다”고 24일 밝혔다. 대우건설은 “이번 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "2c6b9ec87e7bc9505880cfeb0a35b5ef",
+    "source": "dnews",
+    "title": "[인사] 하나증권",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612240902391670719",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "content": "◇하나증권<부사장 승진> △S&T그룹장 박헌준 △준법감시인 강희정<전무 승진> △IB그룹장 신명철 △AI디지털그룹장 조대헌 △대체금융부문장 명선우 △경영전략본부장 김동식<상무 선임> △S&T지원본부장 김유진 △WM영업본부장 김현엽 △PWM본부장 박춘희(겸 THE센터필드 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-24T03:00:00.000Z"
+  },
+  {
+    "id": "f11642bc400c2f9fb19f124c5951f751",
+    "source": "dnews",
+    "title": "호반산업, 영동고속도로 서창∼안산 확장공사 1공구 수주 유력",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221615443360474",
+    "publishedAt": "2026-12-24T02:00:00.000Z",
+    "content": "호반산업이 ‘고속국도 제50호 영동선(서창∼안산) 확장공사(제1공구)’ 수주에 다가섰다.22일 한국도로공사에 따르면 이날 이 공사에 대한 가격개찰을 집행한 결과, 호반산업 컨소시엄이 종합심사 1순위에 올랐다.총 22개사가 입찰에 참여한 가운데 호반산업 컨소시엄은 예정가 ...",
+    "summary": null,
+    "filter": "입찰",
+    "createdAt": "2026-12-24T02:00:00.000Z"
   },
   {
     "id": "4a1fa6f5507a55996a093bfcb3c9c9e4",
