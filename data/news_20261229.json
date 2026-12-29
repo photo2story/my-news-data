@@ -1,5 +1,25 @@
 [
   {
+    "id": "5dd907ecf414d6df2fda741051b30b33",
+    "source": "engdaily",
+    "title": "항만배후단지 불법전대 차단법 나올까",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24237",
+    "publishedAt": "2026-12-29T08:56:00.000Z",
+    "summary": null,
+    "filter": "단지",
+    "createdAt": "2026-12-29T08:56:00.000Z"
+  },
+  {
+    "id": "df9bff7107cc998a9878b851f002211e",
+    "source": "engdaily",
+    "title": "3분기 건설 계약액 77조원…공공부문 순수토목은 30% 감소",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24236",
+    "publishedAt": "2026-12-29T07:58:00.000Z",
+    "summary": null,
+    "filter": "토목",
+    "createdAt": "2026-12-29T07:58:00.000Z"
+  },
+  {
     "id": "3757452db4c6273790e0ddd2b82d757e",
     "source": "dnews",
     "title": "건설업 노동생산성 5년간 11.6％ 뒷걸음",
@@ -255,6 +275,50 @@
     "source": "dnews",
     "title": "서울서 결혼하면 100만원… 4050연금도 지원",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291304266900152",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
+    "id": "cac5b6c7b534f6674cbc21a3cc7c2aa2",
+    "source": "dnews",
+    "title": "붕괴 우려 SOC ‘고위험 해체’ 분류…구조기술사ㆍ국토안전관리원 이중 검증",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291348323130166",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]정부가 노후 사회기반시설(SOC) 해체 과정의 붕괴사고를 막기 위해 대형ㆍ고위험 시설물을 별도 분류하고 전 단계 안전관리를 강화한다. 국토교통부는 지난 5월 26일 발생한 서울 해체공사 붕괴사고 조사 결과와 함께 이 같은 내용의 ‘SOC 시설물 ...",
+    "summary": null,
+    "filter": "SOC",
+    "createdAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
+    "id": "3b1a7b39eaf3025c4f7aee1ed201e3ac",
+    "source": "dnews",
+    "title": "턴키 ‘춘천시 소각시설 증설사업’ 수의계약 전망",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291619248480209",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "content": "턴키(설계ㆍ시공 일괄입찰) 방식의 ‘춘천시 소각시설 증설사업’이 세 차례 연속 유찰돼 수의계약으로 전환될 전망이다.29일 한국환경공단에 따르면 이날 이 공사의 PQ(입찰참가자격 사전심사) 마감 결과, 계룡건설산업 컨소시엄만 신청서를 제출해 유찰됐다.계룡건설산업은 지분 ...",
+    "summary": null,
+    "filter": "턴키",
+    "createdAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
+    "id": "27350d390b77a369392ffb0cea9fe3a8",
+    "source": "dnews",
+    "title": "[재개발ㆍ재건축 속도가 답이다] ⑤금천구, 주민이 끌고 행..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291446586560176",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
+    "id": "6fd7f1517c4f7fe93f6e31d3f2c96361",
+    "source": "dnews",
+    "title": "서울시, 제도 개선 없으면 한양도성 세계유산 철회 검토",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291527558310196",
     "publishedAt": "2026-12-29T03:00:00.000Z",
     "content": "",
     "summary": null,
