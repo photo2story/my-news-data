@@ -1,5 +1,16 @@
 [
   {
+    "id": "0a086a8ecffb267a9692149d3f3ef427",
+    "source": "dnews",
+    "title": "이도테라원, 군산 등에 분산형 태양광 발전사업 추진",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281707303420064",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "content": "[대한경제=김승수 기자]이도테라원(대표이사 정종찬)은 군산ㆍ울산ㆍ평택 등에서 약 5㎿ 규모의 분산형(소규모) 태양광 발전사업을 추진한다고 28일 밝혔다.분산형 태양광(조감도)은 공장 지붕이나 주차장 등 이미 사용 중인 공간에 발전설비를 설치해 신재생에너지 공급을 늘릴 ...",
+    "summary": null,
+    "filter": "태양광",
+    "createdAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
     "id": "9b57a23051a7ef81d6424ce958516726",
     "source": "dnews",
     "title": "기술형 적격심사, 변별력 제고안 윤곽",
@@ -88,14 +99,65 @@
     "createdAt": "2026-12-29T03:00:00.000Z"
   },
   {
-    "id": "0a086a8ecffb267a9692149d3f3ef427",
+    "id": "1af80504df773c14eecbb5ad9f6c80f4",
     "source": "dnews",
-    "title": "이도테라원, 군산 등에 분산형 태양광 발전사업 추진",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281707303420064",
-    "publishedAt": "2026-12-28T21:01:00.000Z",
-    "content": "[대한경제=김승수 기자]이도테라원(대표이사 정종찬)은 군산ㆍ울산ㆍ평택 등에서 약 5㎿ 규모의 분산형(소규모) 태양광 발전사업을 추진한다고 28일 밝혔다.분산형 태양광(조감도)은 공장 지붕이나 주차장 등 이미 사용 중인 공간에 발전설비를 설치해 신재생에너지 공급을 늘릴 ...",
+    "title": "[부음]심재범(삼호개발㈜ 대표이사)씨 부친상",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612290923539840103",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "content": "▲심윤섭씨 별세, 심재범(삼호개발㈜ 대표이사)씨 부친상=28일, 삼성서울병원 장례식장 17호실, 발인 30일 오후 12시15분, 장지 용인공원 아너스톤. (02)3410-3151〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
     "summary": null,
-    "filter": "태양광",
-    "createdAt": "2026-12-28T21:01:00.000Z"
+    "filter": "soc",
+    "createdAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
+    "id": "80741cfaad0ded7b212d89d0f9c420d6",
+    "source": "dnews",
+    "title": "[부고] 김철우(교보증권 소비자보호본부 본부장)씨 장인상",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281600531680047",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "content": "▲최태한씨 별세, 김철우(교보증권 소비자보호본부 본부장)씨 장인상 = 28일, 서울적십자병원장례식장 특2호실, 발인 30일 오전 8시, 장지 경기도 파주시 광탄면 새문안추모관. (02)2002-8444〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-29T03:00:00.000Z"
+  },
+  {
+    "id": "0eb9e0228430a80ef23fbadcaf45fbec",
+    "source": "engdaily",
+    "title": "국토안전관리원, 국회사무처와 지반침하 사고 예방 협약 체결",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24230",
+    "publishedAt": "2026-12-29T01:24:00.000Z",
+    "summary": null,
+    "filter": "지반침하",
+    "createdAt": "2026-12-29T01:24:00.000Z"
+  },
+  {
+    "id": "56df3b2eadad00f5f5eb04dc4fa351d8",
+    "source": "engdaily",
+    "title": "철도공단, 남부내륙철도 운전보안시설 설계공모",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24229",
+    "publishedAt": "2026-12-29T01:12:00.000Z",
+    "summary": null,
+    "filter": "설계공모",
+    "createdAt": "2026-12-29T01:12:00.000Z"
+  },
+  {
+    "id": "9fc5462d58d4ceb72818044443254371",
+    "source": "engdaily",
+    "title": "내년 특급 건설사업관리기술인 하루 임금 40만원",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24226",
+    "publishedAt": "2026-12-29T00:28:00.000Z",
+    "summary": null,
+    "filter": "건설사업관리",
+    "createdAt": "2026-12-29T00:28:00.000Z"
+  },
+  {
+    "id": "f0c0988aca59b673e54c6474766b86ee",
+    "source": "engdaily",
+    "title": "12월 5주 엔지니어링 주간 입낙찰 동향",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24225",
+    "publishedAt": "2026-12-29T00:28:00.000Z",
+    "summary": null,
+    "filter": "엔지니어링",
+    "createdAt": "2026-12-29T00:28:00.000Z"
   }
 ]
