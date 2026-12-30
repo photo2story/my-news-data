@@ -1,5 +1,69 @@
 [
   {
+    "id": "627e088365f063a9ae6ded4d212958e3",
+    "source": "engdaily",
+    "title": "코레일, 국내 철도기업 12곳 필리핀 진출 지원",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24244",
+    "publishedAt": "2026-12-30T05:26:00.000Z",
+    "summary": null,
+    "filter": "철도",
+    "createdAt": "2026-12-30T05:26:00.000Z"
+  },
+  {
+    "id": "547d96b58e327c8bbdfa5f86767f031e",
+    "source": "dnews",
+    "title": "동국씨엠, ‘글로벌 영업통’ 이현식 대표이사 선임",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301127055900333",
+    "publishedAt": "2026-12-30T05:06:00.000Z",
+    "content": "[대한경제=박흥순 기자]동국제강그룹의 냉연도금ㆍ컬러강판 전문기업 동국씨엠이 ‘글로벌 영업 전문가’ 이현식 사장을 대표이사로 선임했다.동국씨엠은서울 을지로 본사 페럼타워에서 임시주주총회를 열고 이 사장을 사내이사로 선임한 데 이어, 이사회에서 대표이사로 선임했다고 30일 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T05:06:00.000Z"
+  },
+  {
+    "id": "7d4c697653ba8103fbbffac0b1290382",
+    "source": "dnews",
+    "title": "“재개발 뜻 못 꺾는다”… 종로 창신9·10구역, 재징구 끝내 모두 75%",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301350301980360",
+    "publishedAt": "2026-12-30T04:56:00.000Z",
+    "content": "[대한경제=임성엽 기자]종로구청의 동의서 재징구 요구로 4개월가량 멈춰 섰던 서울 종로구 창신9·10구역 재개발이 우여곡절 끝에 다시 본궤도에 올랐다. 행정 지연이라는 악재 속에서도 두 구역 모두 단기간에 법정 동의율(75%)을 다시 채우면서, 재개발을 향한 주민들의 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T04:56:00.000Z"
+  },
+  {
+    "id": "2f243e448ad2e3bfe73063edb2bd5880",
+    "source": "engdaily",
+    "title": "경기도, 29개 철도사업 추진…국토부와 실무협의체 구성",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24243",
+    "publishedAt": "2026-12-30T04:52:00.000Z",
+    "summary": null,
+    "filter": "철도",
+    "createdAt": "2026-12-30T04:52:00.000Z"
+  },
+  {
+    "id": "0b39305ccd9758ac538ab19b477e47a3",
+    "source": "dnews",
+    "title": "철강산업 경쟁력 강화 위한 청사진 마련한다",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301031056530302",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "산업부, 30일 제1차 철강산업 기본계획 수립 위한 업계 간담회경쟁력 강화·저탄소 전환·공정경쟁·생태계 강건화 등 방향 제시[대한경제=신보훈 기자]정부가 철강산업의 중장기 경쟁력 강화를 위한 첫번째 기본계획 마련에 나섰다. 글로벌 공급과잉과 주요국의 보호무역 강화, 저 ...",
+    "summary": null,
+    "filter": "기본계획",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "e90ed7041e79b6c51a9d9d936008a0fc",
+    "source": "dnews",
+    "title": "KCC, 오늘의집과 은평천사원 생활공간 개선",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300855202920252",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "[대한경제=김민수 기자]KCC(대표 정몽진, 정재훈)는 오늘의집과 협업해 서울시 은평구 소재 은평천사원 생활공간 개선에 나섰다고 30일 밝혔다. 개선 과정을 담은 영상은 오늘의집 공식 유튜브 ‘비포&애프터’ 코너 100회 특집에서 볼 수 있다.은평천사원은 바닥 면적 약 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
     "id": "7463759e99f8e85d8f2179a75a5814e9",
     "source": "dnews",
     "title": "삼표그룹 정인욱학술장학재단, 복지기관 3000만원 후원",
@@ -77,6 +141,17 @@
     "createdAt": "2026-12-30T03:00:00.000Z"
   },
   {
+    "id": "a05bdce036c5a6089cbeeddb5a267943",
+    "source": "dnews",
+    "title": "[도시정비시장 풍향계] IPARK현대산업개발, 루브르 박물관 설계사와 맞손…분당 목련마을 ‘명품 입지’로",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301026238680299",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "설계 엔지니어 출신 강민석 대표, 재건축 현장 점검빌모트, 구글 런던 사옥 등 자연을 중심 둔 설계 두각[대한경제=이종무 기자]IPARK현대산업개발이 경기 성남 1기 신도시 분당 목련마을 재건축 사업 수주를 위해 루브르 박물관과 루이비통(LVMH)그룹 본사 프로젝트에 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
     "id": "3b17a7a97f857b8301515974b66c7e50",
     "source": "dnews",
     "title": "[정비톡] ‘걷느냐’보다 ‘어떻게 재느냐’… 재초환 80곳의 예고된 다툼",
@@ -85,6 +160,72 @@
     "content": "반포현대 조합 “인근 116% 오를 때 22%만 인정”전재연 “법 아닌 국토부 지침 고치면 될 일”오늘(30일) 서울 강남권 첫 재건축부담금 고지서가 서초구 반포현대에 나갈 예정입니다. 이틀 전 전국 재건축 조합장들은 오세훈 서울시장을 만나 재건축초과이익환수제(재초환) ...",
     "summary": null,
     "filter": "국토부",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "d4462a9d2c577c7565faf985817ee278",
+    "source": "dnews",
+    "title": "[부음] 최상문(전 삼성물산 국내영업팀 수석)씨 본인상",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301350571120361",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "▲최상문(전 삼성물산 국내영업팀 수석)씨 별세= 29일, 삼성서울병원 장례식장 3호실(서울시 강남구 일원로 81), 31일, 장지 용인아너스톤 (02)3410-3151〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "8f1706a6fa5ff1abca2c951404af5b6f",
+    "source": "dnews",
+    "title": "[인사] 한국전기안전공사",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301124582220331",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "◇한국전기안전공사 <1(가)급 승진ㆍ이동> △인사노무처장 박중윤 △AI디지털처장 정용욱 △감사실장 조성현 <1(가)급 이동> △홍보실장 서영환 △경영지원처장 박지영 △법령기준처장 박찬영 △전기안전인재개발원장 황광수 △서울본부장 강현경 <1(나)급 승진ㆍ이동> △서울남부 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "45cd75c99af4b08cb8a9d256bad144a0",
+    "source": "dnews",
+    "title": "한화 건설부문 “천장서 내려오는 전기차 충전기, 내년 한화포레나 적용”",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301051244660317",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "[대한경제=황은우 기자]한화 건설부문은 지난 29일 서울 중구 장교동 한화빌딩에서 이브이시스와 전기차 충전 인프라 구축ㆍ운영을 위한 업무협약(MOU)을 체결했다고 30일 밝혔다. 이브이시스는 롯데이노베이트의 전기차 충전 자회사다.양사는 역할을 나눴다. 한화 건설부문은 ...",
+    "summary": null,
+    "filter": "인프라",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "9858dd431df86b97f7eebdd0736513a9",
+    "source": "dnews",
+    "title": "[인사] DB증권·자산운용",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301031488390303",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "◇DB증권<임원선임> △WM·지원 총괄 최종천<보임>△WM부문장 김태수△2지역본부장 서경훈△IB2본부장 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "fd81274807d9faf8ff5cd2e5126c6c0d",
+    "source": "dnews",
+    "title": "[인사] iM증권",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300955007910278",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "◇iM증권<상무 승진> △Wholesale본부장 이용우<상무보 신규 선임> △리서치본부장 김윤상 △채권사업실장 최정순 △WM본부장 안성수<전무 이동> △디지털플랫폼부문장 고태봉<상무 이동> △IB부문장 이종혁 △대체투자본부장 김경식<상무보 이동> △금융소비자보호본부장 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "9969a435e8d268569cab883e560f6b36",
+    "source": "dnews",
+    "title": "[인사] 누리플랜그룹",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300824495730248",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "◇유니슨HKR <부회장 승진> △대표이사 이진옥 ◇누리온 <이사 승진> △사업1팀장 유선호 ◇누리웍스 <이사 승진> △영업지원팀 신정균 ◇누리플랜그룹 <보임> △그룹 전략기획실장 장동택(누리온 대표 겸직 해제) 〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 ...",
+    "summary": null,
+    "filter": "soc",
     "createdAt": "2026-12-30T03:00:00.000Z"
   },
   {
@@ -99,26 +240,58 @@
     "createdAt": "2026-12-30T03:00:00.000Z"
   },
   {
-    "id": "e90ed7041e79b6c51a9d9d936008a0fc",
+    "id": "02ffbe8fe048a2e3bed185f1ea831954",
     "source": "dnews",
-    "title": "KCC, 오늘의집과 은평천사원 생활공간 개선",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300855202920252",
-    "publishedAt": "2026-12-30T00:37:00.000Z",
-    "content": "[대한경제=김민수 기자]KCC(대표 정몽진, 정재훈)는 오늘의집과 협업해 서울시 은평구 소재 은평천사원 생활공간 개선에 나섰다고 30일 밝혔다. 개선 과정을 담은 영상은 오늘의집 공식 유튜브 ‘비포&애프터’ 코너 100회 특집에서 볼 수 있다.은평천사원은 바닥 면적 약 ...",
+    "title": "서울연구원 “공공기관 174곳 추가 이전 실효성 따져야”",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301022524190297",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "",
     "summary": null,
     "filter": "soc",
-    "createdAt": "2026-12-30T00:37:00.000Z"
+    "createdAt": "2026-12-30T03:00:00.000Z"
   },
   {
-    "id": "9969a435e8d268569cab883e560f6b36",
+    "id": "15739da7c5b00db3b2142337e0cb07a1",
     "source": "dnews",
-    "title": "[인사] 누리플랜그룹",
-    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300824495730248",
-    "publishedAt": "2026-12-30T00:37:00.000Z",
-    "content": "◇유니슨HKR <부회장 승진> △대표이사 이진옥 ◇누리온 <이사 승진> △사업1팀장 유선호 ◇누리웍스 <이사 승진> △영업지원팀 신정균 ◇누리플랜그룹 <보임> △그룹 전략기획실장 장동택(누리온 대표 겸직 해제) 〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 ...",
+    "title": "“AI가 흉내 낼 수 없는 비인지역량 평가한다”",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301042013370308",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "a0e58ffc02a71df54624d9c9f9123983",
+    "source": "dnews",
+    "title": "주차장 디자인 바꿨더니 근접사고 86% 감소",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301114496750324",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "",
     "summary": null,
     "filter": "soc",
-    "createdAt": "2026-12-30T00:37:00.000Z"
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "e69b0dd5d3e1d9cba76273306cfa6cb3",
+    "source": "engdaily",
+    "title": "울산항만공사, 울산항역 유휴부지 사업자 재모집",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24242",
+    "publishedAt": "2026-12-30T02:48:00.000Z",
+    "summary": null,
+    "filter": "항만",
+    "createdAt": "2026-12-30T02:48:00.000Z"
+  },
+  {
+    "id": "40a393c36a3f5a96c5dfc01160c12277",
+    "source": "dnews",
+    "title": "왕숙2지구 에듀클러스터 턴키 ‘3파전’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291030523120116",
+    "publishedAt": "2026-12-30T02:00:00.000Z",
+    "content": "내년 1월11일 현장설명…3월16일 입찰 마감[대한경제=안재민 기자]추정금액 989억원 규모의 ‘(가칭)왕숙2지구 에듀클러스터 조성공사’를 둘러싼 수주전이 3파전으로 치러진다.29일 조달청에 따르면 지난 28일 경기도교육청 수요로 턴키(설계ㆍ시공 일괄입찰) 방식의 이 ...",
+    "summary": null,
+    "filter": "턴키",
+    "createdAt": "2026-12-30T02:00:00.000Z"
   },
   {
     "id": "d39647ccf83835856e36cc45a7570378",
