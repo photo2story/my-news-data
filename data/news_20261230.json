@@ -1,5 +1,46 @@
 [
   {
+    "id": "e96a9589167408a7a5cdf01af1d3a31f",
+    "source": "dnews",
+    "title": "반도건설 소비자 참여형 온라인 콘텐츠 ‘通했다’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301748382590441",
+    "publishedAt": "2026-12-30T08:49:00.000Z",
+    "content": "유튜브ㆍ인스타그램 등 주요 채널 구독자 전년比 평균 39.2% 증가[대한경제=이종무 기자]반도건설은 올해 유튜브, 인스타그램, 웹진, 블로그 등 공식 온라인 채널을 조회 수와 구독자 수 등 주요 지표에서 뚜렷한 성장세를 기록했다고 30일 밝혔다.유튜브와 웹진을 중심으로 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T08:49:00.000Z"
+  },
+  {
+    "id": "e3f4faaddb039dc4763e65d5432db3d6",
+    "source": "engdaily",
+    "title": "국토안전관리원, 지반침하 사고 54% 감소",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24250",
+    "publishedAt": "2026-12-30T06:30:00.000Z",
+    "summary": null,
+    "filter": "지반침하",
+    "createdAt": "2026-12-30T06:30:00.000Z"
+  },
+  {
+    "id": "d59473f411ba139db9b329988f05fd81",
+    "source": "engdaily",
+    "title": "철도공단, 일산선 화정·원당역 개량 완료",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24249",
+    "publishedAt": "2026-12-30T06:26:00.000Z",
+    "summary": null,
+    "filter": "철도",
+    "createdAt": "2026-12-30T06:26:00.000Z"
+  },
+  {
+    "id": "b0ef88f433d00b4f63ea932735efbe10",
+    "source": "engdaily",
+    "title": "인천 구월2지구, 실시설계 경제성 검토 착수",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24248",
+    "publishedAt": "2026-12-30T06:15:00.000Z",
+    "summary": null,
+    "filter": "실시설계",
+    "createdAt": "2026-12-30T06:15:00.000Z"
+  },
+  {
     "id": "627e088365f063a9ae6ded4d212958e3",
     "source": "engdaily",
     "title": "코레일, 국내 철도기업 12곳 필리핀 진출 지원",
@@ -266,6 +307,94 @@
     "source": "dnews",
     "title": "주차장 디자인 바꿨더니 근접사고 86% 감소",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301114496750324",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "4904a6f28f40cec665fc49463f539f05",
+    "source": "dnews",
+    "title": "‘LRI공법’ 서울시 세미쉴드 공모 연속 낙점",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291841239630231",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "올해 서울시의 마지막 비개착 공법 공모는 경원종합개발의 세미쉴드 공법을 위한 활재 주입장치(LRI공법)에 돌아갔다.서울시 성북구는 미아-7 소구역 하수관로 정비사업에 적용할 비개착(세미쉴드) 공법으로 경원종합개발의 LRI공법을 선정했다고 30일 밝혔다.이 사업은 성북구 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "60f85bf8b11eea392ce9c7aa3f29dfe1",
+    "source": "dnews",
+    "title": "건축사 실무수련 기준 개편…건축사 자격제도 개편안 ‘추가 검토’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300910171410255",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "[대한경제=이재현 기자]국토교통부가 현장 실무역량을 갖춘 건축 전문가를 양성하기 위해 건축사 실무수련 제도를 대폭 손질한다. 국토부는 이 같은 내용을 담은 ‘건축사법’ 시행령 및 시행규칙 일부 개정령안을 오는 31일부터 내년 2월 10일까지 입법예고한다고 30일 밝혔다 ...",
+    "summary": null,
+    "filter": "국토교통부",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "5f5bdcf3c891d1a4d146b2ef0bd6ea30",
+    "source": "dnews",
+    "title": "석탄발전 폐지 앞두고 ‘고용 안전망’ 구축",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301417294040367",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "석탄화력발전소 폐지로 일자리를 잃을 수 있는 노동자를 지원하기 위해 정부와 발전 5사가 공동 대응에 나선다. 협력사 노동자까지 묶어 고용 현황을 파악하고 직무전환과 재배치를 지원하는 게 핵심이다. 다만 구체적인 지원 규모와 재원은 협약에 담기지 않아 후속 대책이 뒤따라 ...",
+    "summary": null,
+    "filter": "발전소",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "0cd0b50a50f14918e5c34ddaa4eedc5b",
+    "source": "dnews",
+    "title": "[도시정비시장 풍향계] 30일 심사를 사흘 만에…마천2구역 조합설립 인가 ‘숨은 공신’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301538565210396",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "주민 동의와 조합 발빠른 움직임에송파구 재개발 신속행정으로 화답[대한경제=이종무 기자]20년을 돌아온 서울 송파구 마천2구역 재개발이 추진위원회 승인 8개월 만에 조합설립 인가를 받고 내년 상반기 시공사 선정을 향해 내달린다. 주민의 높은 동의(75.79%)와 조합의 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "1f6b366cec7854a0a8107da2221a1731",
+    "source": "dnews",
+    "title": "법령상 700% 대신 ‘500% 원칙’… 서울시, 민복 연착륙·선별 관리 방점",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301447507540379",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "[대한경제=임성엽 기자]서울시의 이번 민간 도심복합개발사업(민복) 주거중심형 운영기준은 시장 관리와 난개발 차단에 방점이 찍혔다.기존 정비사업 운영체계와의 충돌을 두고 고심해 온 시는 용적률 500% 원칙과 접도 강화ㆍ공모제를 통해 제도를 연착륙시키겠다는 방침이다.30 ...",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "b5025a1760024786753e0cf920c77082",
+    "source": "dnews",
+    "title": "부동산원, 국토부 공직복무관리 평가 ‘톱3’",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301555315500401",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "[대한경제=황은우 기자]한국부동산원은 국토교통부의 ‘2026년 공공기관 공직복무관리업무 추진실적 평가’에서 우수 기관으로 선정됐다고 30일 밝혔다.국토부는 매년 산하 공공기관을 평가해 우수 기관 3곳에 장관 표창을 준다. 공직복무관리계획 수립ㆍ이행, 자체 감사ㆍ감찰 활 ...",
+    "summary": null,
+    "filter": "국토교통부",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "5cb6236d0be620e4d9a646a4668e2774",
+    "source": "dnews",
+    "title": "서초구, ‘강남 재초환 1호’ 반포현대에 174.8억 부담금 통보",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301750379940442",
+    "publishedAt": "2026-12-30T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-30T03:00:00.000Z"
+  },
+  {
+    "id": "3091547018904b1f4a8e3b4d6e34769c",
+    "source": "dnews",
+    "title": "신내역 일대 자족형 복합도시 성장 기대감",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301429486190373",
     "publishedAt": "2026-12-30T03:00:00.000Z",
     "content": "",
     "summary": null,
