@@ -1,5 +1,16 @@
 [
   {
+    "id": "aee65220634206f95133a2f2a8ec3ff9",
+    "source": "dnews",
+    "title": "[인사] 건축공간연구원",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311519309220537",
+    "publishedAt": "2026-12-31T06:19:00.000Z",
+    "content": "◇건축공간연구원 <인사발령> △부원장 성은영 △기획조정실장 이여경 △건축혁신본부장 김용국 △공간AI·빅데이터본부장 이종민 △기획조정실 연구조정팀장 손은신〈ⓒ 대한경제신문(www.dnews.co.kr), 무단전재 및 수집, 재배포금지〉",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-31T06:19:00.000Z"
+  },
+  {
     "id": "9b06ce6fccd41514fe8d84ab06e090ea",
     "source": "dnews",
     "title": "지반침하 사고 지난해 절반 이상 감소…총 82건",
@@ -86,5 +97,48 @@
     "summary": null,
     "filter": "soc",
     "createdAt": "2026-12-31T03:00:00.000Z"
+  },
+  {
+    "id": "1bfadb5792ff893dd4e2eb40f0fa9371",
+    "source": "dnews",
+    "title": "서울에너지공사, 버리던 폐열·AI로 돌파구… 연 140억 원가 절감 노린다",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311829150470559",
+    "publishedAt": "2026-12-31T03:00:00.000Z",
+    "content": "[대한경제=임성엽 기자]서울에너지공사가 도시가스 단가 급등과 설비 노후화라는 집단에너지 업계의 이중고를 기술 혁신과 발상의 전환으로 돌파하고 있다. 대형 설비를 새로 짓는 대신 버려지던 폐열을 끌어오고 운전 공정에 인공지능(AI)을 결합해, 이미 확인된 현장 절감액만 ...",
+    "summary": null,
+    "filter": "AI",
+    "createdAt": "2026-12-31T03:00:00.000Z"
+  },
+  {
+    "id": "61f45e014ba973c1f8e9bc8503cc927e",
+    "source": "dnews",
+    "title": "오세훈 서울시장 “새로운 전성기 열어가는 한 해로 만들 ..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311110344640506",
+    "publishedAt": "2026-12-31T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-31T03:00:00.000Z"
+  },
+  {
+    "id": "8accc78a78c39d945c78e612c5513735",
+    "source": "dnews",
+    "title": "임만균 서울시의장 “시민 삶 앞에 놓인 문턱 낮추는 데 온..",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311057472670501",
+    "publishedAt": "2026-12-31T03:00:00.000Z",
+    "content": "",
+    "summary": null,
+    "filter": "soc",
+    "createdAt": "2026-12-31T03:00:00.000Z"
+  },
+  {
+    "id": "ce49b0fc6df614503119679bf4bb365a",
+    "source": "engdaily",
+    "title": "정의경 국토부 차관 “균형발전 맞춰 철도망 확충하겠다”",
+    "link": "https://www.engdaily.com/news/articleView.html?idxno=24254",
+    "publishedAt": "2026-12-31T00:45:00.000Z",
+    "summary": null,
+    "filter": "철도망",
+    "createdAt": "2026-12-31T00:45:00.000Z"
   }
 ]
